@@ -1,20 +1,20 @@
 {
-  "date": "2026年12月4日星期五",
-  "dayOfWeek": "2026年12月4日星期五",
+  "date": "2026年12月5日星期六",
+  "dayOfWeek": "2026年12月5日星期六",
   "isWeekly": false,
   "categories": [
     {
       "key": "paper",
       "icon": "📄",
       "name": "前沿论文",
-      "commentary": "本批论文集中在表征与感知的可解释性、扩散模型加速与训练效率、以及具身智能的可靠性与可控性。",
+      "commentary": "这批论文集中在几何感知、经验学习与失败预测等 Agent 能力，以及扩散模型加速和生成多样性优化。",
       "articleCount": 8,
       "articles": [
         {
           "id": "ba1a7e97",
           "title": "Agentic Geometric Perception",
-          "zh": "智能体式几何感知",
-          "summary": "如果你在做机器人或具身智能，想让 Agent 自己判断空间几何关系而不只是被动看图，这篇提供了一条把感知做成主动过程的路线",
+          "zh": "Agentic 几何感知",
+          "summary": "如果你在做具身智能或机器人场景理解，这篇把\"几何感知\"从一次性预测变成可主动决策的 Agent 流程，值得关注它的任务定义和评测方式",
           "source": "arXiv",
           "url": "http://arxiv.org/abs/2612.06322v1",
           "category": "paper",
@@ -22,14 +22,14 @@
           "time": "12月4日 02:59 · 凌晨",
           "author": "Seokju Cho, Chan Hee Song 等",
           "body": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combination, follow inference procedures designed in advance, limiting their ability to handle unexpected inputs and to correct errors. We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the inference procedure itself. We instantiate this formulation with an off-the-shelf coding agent that, given images or video, a natural language task description, and existing methods as tools, writes and executes a program tailored to each sample without task-specific training. Across 12 tasks spanning camera and object pose estimation, point tracking, and view synthesis, this minimal instantiation outperforms the strongest existing method in 15 of 16 benchmark settings, with accuracy improvements of up to 5.8x. Beyond improving accuracy, the programs constructed by the agent reveal useful combinations of information and geometric reasoning, suggesting directions for future geometric perception methods.",
-          "bodyZh": "AI 智能体（AI agents）带来了一种全新的解题方式：它们不再死守固定流程，而是会动态组合工具、查看中间结果，并随时调整策略。我们把这套能力放到几何感知（geometric perception）里来研究——也就是从视觉观测中恢复三维结构和运动；因为真实场景里拍的图片和视频，往往需要不同来源的证据和不同的推理策略。现有方法，不管是前馈式（feed-forward）、基于优化的（optimization-based），还是两者结合，走的都是事先设计好的推理流程（inference procedure），这就让它们遇到意外输入时不够灵活，也不容易纠错。我们提出“智能体式几何感知”（Agentic Geometric Perception）：让智能体在测试时计算（test-time computation）中，直接去搜索推理流程本身。我们用现成的编程智能体（off-the-shelf coding agent）把这个思路落地：给它图片或视频、自然语言任务描述，再把现有方法当工具，它就能针对每个样本写出并执行一段程序，而且不需要针对任务做专门训练。在覆盖相机和物体位姿估计（pose estimation）、点跟踪（point tracking）、视图合成（view synthesis）的 12 个任务上，这个最简版本在 16 个基准测试设置（benchmark settings）里有 15 个超过最强现有方法，准确率最高提升 5.8 倍。除了更准，智能体写出来的程序还显示出信息和几何推理的一些有用组合，这也给未来几何感知方法指了方向。",
+          "bodyZh": "AI智能体（AI agents）带来了一种全新的解题方式：它们会动态组合工具、查看中间结果、随时调整策略，而不是死板地照着固定流程走。我们把这套能力放到几何感知（geometric perception）里研究，也就是从视觉观测中恢复三维结构和运动——在真实场景里拍到的图像和视频，往往需要不同来源的证据和不同的推理策略。现有方法不管是前馈式（feed-forward）、基于优化（optimization-based），还是两者结合，走的都是事先设计好的推理流程（inference procedure），这就限制了它们处理意外输入和纠正错误的能力。我们提出了智能体几何感知（Agentic Geometric Perception）这一框架：让智能体在测试时计算（test-time computation）中，直接去搜索推理流程本身。我们用现成的编程智能体（off-the-shelf coding agent）把这个框架落地：给它图像或视频、用自然语言写的任务描述，再把现有方法当成工具，它就能针对每个样本写出并执行一段专属程序，而且不需要任务专用训练。在覆盖相机和物体位姿估计（camera and object pose estimation）、点跟踪（point tracking）和视图合成（view synthesis）的12个任务上，这个最简实现就在16个基准测试设置（benchmark settings）中的15个里超过了最强现有方法，准确率最高提升到5.8倍。除了更准，智能体构造出来的程序还揭示了信息和几何推理之间一些有用的组合方式，这也给未来的几何感知方法指了方向。",
           "freeLink": ""
         },
         {
           "id": "935ae8aa",
           "title": "Linear? Representation? Hypothesis?",
-          "zh": "线性？表征？假设？——线性表征假设的再审视",
-          "summary": "如果你把\"概念在表征空间里是线性的\"当成理所当然的前提，这篇会提醒你，这个假设本身可能还站不住脚",
+          "zh": "线性？表征？还是假设？",
+          "summary": "如果你在纠结某个能力到底藏在模型的线性方向、表征空间还是假设检验里，这篇标题就在提醒你——先分清问题属于哪一类再动手",
           "source": "arXiv",
           "url": "http://arxiv.org/abs/2612.06321v1",
           "category": "paper",
@@ -37,14 +37,14 @@
           "time": "12月4日 02:59 · 凌晨",
           "author": "Benjamin Heinzerling, Kentaro Inui",
           "body": "Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and \"representation\" mean, yielding hypotheses with distinct empirical claims. Building on prior work, we develop a framework that organizes these claims into seven categories and defines assessment criteria for each. Applying these criteria clarifies when studies invoking the LRH provide evidence for the same claim and when they address different questions. The evidence broadly supports linear decodability, with more variable findings for geometry, transfer, and behavioral control. We illustrate these distinctions through experiments on number representations, finding accurate decoding alongside limited transfer across prompts and unsuccessful interventions based on probe predictions. Our framework can help contextualize existing findings and guide experiments that test explicit representational claims. Since many of these distinctions are independent of linearity, we expect the framework to be useful beyond the LRH.",
-          "bodyZh": "线性表征假说（linear representation hypothesis, LRH）在被使用时，往往把关于“线性”和“表征”到底指什么的不同假设混在一起，而且这些假设常常没被明说，结果就得到一批实证主张各不相同的假说。我们在前人工作基础上搭了一个框架，把这些主张归成七类，并给每一类定出评估标准。用这些标准一衡量，就能看清：有些研究虽然都打着LRH的旗号，其实是在给同一个主张提供证据；有些则是在回答完全不同的问题。总体来看，证据比较支持线性可解码性（linear decodability），但在几何结构（geometry）、迁移（transfer）和行为控制（behavioral control）上，结果波动更大。我们用数字表征（number representations）的实验来说明这些区别：解码可以很准，但换一种提示（prompt）后迁移有限，而且基于探针（probe）预测做的干预并不成功。这个框架能帮我们理解已有发现到底处在什么位置，也能指导那些要检验明确表征主张的实验。因为其中很多区分并不依赖“线性”这个条件，所以我们预计这个框架不只对LRH有用。",
+          "bodyZh": "大家用“线性表征假说”（LRH）的时候，常常把关于“线性”和“表征”的不同假设混在一起，而且很多假设还没明说，结果同一个假说名下就冒出各种不同的实证主张。基于已有研究，我们搭了一个框架，把这些主张分成七类，并给每一类定出评估标准。用这些标准一套，就能看清楚：哪些研究虽然都打着LRH的旗号，其实支持的是同一个主张；哪些研究问的根本不是一回事。证据总体上支持“线性可解码性”（linear decodability），但在几何（geometry）、迁移（transfer）和行为控制（behavioral control）这几块，结论就没那么一致。我们拿数字表征做实验来说明这些区别：解码很准，但换一种提示（prompt）后迁移有限，基于探针（probe）预测做的干预也不成功。我们的框架能帮大家把已有发现放回合适语境，也能指导实验去检验明确的表征主张（representational claims）。因为这里面很多区分跟“线性”本身没关系，所以我们觉得这个框架不只在LRH里有用。",
           "freeLink": ""
         },
         {
           "id": "f4138292",
           "title": "Learning to Learn Experiential Knowledge",
-          "zh": "学会学习经验性知识",
-          "summary": "如果你关心模型能不能像人一样从经历中攒经验、而不是每次从零学，这篇讨论的正是这套\"元学习经验\"的机制",
+          "zh": "学习如何学习经验性知识",
+          "summary": "如果你关心 Agent 能不能把踩过的坑沉淀成可复用的经验，这篇讨论的是\"经验\"本身怎么被学习和调用",
           "source": "arXiv",
           "url": "http://arxiv.org/abs/2612.06319v1",
           "category": "paper",
@@ -52,14 +52,14 @@
           "time": "12月4日 02:59 · 凌晨",
           "author": "Tong Chen, Teng Xiao 等",
           "body": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory harnesses and workflows are effective, they are insufficient alone: models often fail to abstract rules or procedures that are salient for reuse, and instead record task-specific details that do not generalize to future tasks. We therefore propose to learn the memory update policy from outcomes on later tasks, using a minimal harness that leaves the model free to decide what to retain. Our method, NoteTaker, trains a notebook model that rewrites a persistent notebook after each task, in two stages: SFT on teacher-generated notebook updates, followed by RL on short task streams, where each update receives credit only from the rewards of subsequent tasks it can influence. On 40-task streams from AppWorld, ALFWorld, and MiniGrid, with Qwen3.5-9B solving the tasks, our trained 9B notebook model raises average held-out success from 33.6 to 53.8, outperforming prior memory harnesses paired with the untrained model, as well as several much larger notebook models. These gains also transfer to held-out tools and environments, to trajectories from other task models, to streams longer than those seen in training, and to other benchmarks in most cases. Our analysis shows that our causal accumulated reward learns more efficiently than the trajectory-outcome and next-task rewards used in prior work, since knowledge often pays off several tasks later.",
-          "bodyZh": "语言模型（language models）现在还是很难靠“从经验里学”在一连串任务上越做越好。我们研究的是经验知识积累（experiential knowledge accumulation）：把前面做任务的过程轨迹（task trajectories）变成可复用的知识（reusable knowledge），用自由文本（free-form text）记下来，让后面任务做得更好。虽然记忆框架（memory harnesses）和工作流（workflows）有用，但光靠它们不够：模型经常抓不住那些以后能复用的关键规则或流程，反而记下一堆只对当前任务有用的细节，换到新任务就不灵了。所以我们提出，从后续任务的结果里学习“记忆更新策略”（memory update policy），用一个尽量简单的执行框架（harness），让模型自己决定该保留什么。我们的方法叫 NoteTaker，训练一个“笔记本模型”（notebook model），让它在每个任务之后重写一份一直保留的笔记本。训练分两步：先做监督微调（SFT），学老师生成的笔记本更新；再做强化学习（RL），在短任务流（task streams）上训练，每次更新只从它能影响到的后续任务奖励（rewards）里拿反馈。我们在 AppWorld、ALFWorld 和 MiniGrid 的 40 个任务流上测试，让 Qwen3.5-9B 去解题；我们训练出的 9B 笔记本模型把平均留出成功率（held-out success）从 33.6 提到 53.8，超过之前那些记忆框架配上未训练模型的效果，也超过好几个大得多的笔记本模型。这些提升还能迁移到没见过的工具和环境、别的任务模型产生的轨迹、比训练时更长的任务流，以及大多数情况下的其他基准测试（benchmarks）。我们的分析显示，我们用的“因果累积奖励”（causal accumulated reward）比之前工作里用的“轨迹结果奖励”（trajectory-outcome rewards）和“下一任务奖励”（next-task rewards）学得更高效，因为知识往往要过好几个任务才真正见效。",
+          "bodyZh": "语言模型（language models）还是很难做到：在一连串任务里靠积累经验越做越好。我们研究的是“经验知识积累”（experiential knowledge accumulation）：把以前做任务的轨迹（task trajectories）变成能重复使用的知识，写成自由文本（free-form text），用来提升后面任务的表现。虽然记忆外挂（memory harnesses）和工作流（workflows）挺有用，但光靠它们不够：模型经常抓不住那些关键、能复用的规则或流程，反而记下一堆只对当前任务有用的细节，换到以后的任务就不灵了。所以我们提出：根据后续任务的结果，来学习“记忆更新策略”（memory update policy）。我们用一个尽量简单的执行框架（harness），让模型自己决定该保留什么。我们的方法叫 NoteTaker，训练一个“笔记本模型”（notebook model）：每做完一个任务，它就重写一个持续保存的笔记本（persistent notebook）。训练分两步：先用老师生成的笔记本更新做监督微调（SFT），再在短任务流（task streams）上做强化学习（RL）。每次更新只从它之后能影响到的任务的奖励（rewards）里拿“功劳”。在 AppWorld、ALFWorld 和 MiniGrid 的 40 个任务流上，用 Qwen3.5-9B 来解题，我们训练出的 9B 笔记本模型把平均留出任务成功率（held-out success）从 33.6 提到 53.8，超过了之前那些记忆外挂配未训练模型的做法，也超过了好几个大得多的笔记本模型。这些提升还能迁移到没见过的工具和环境、别的任务模型产生的轨迹、比训练时更长的任务流，大多数情况下也能迁移到别的基准测试（benchmarks）。我们的分析显示，我们这种“因果累积奖励”（causal accumulated reward）比之前用的“轨迹结果奖励”（trajectory-outcome）和“下一任务奖励”（next-task rewards）学得更高效，因为知识常常要过好几个任务才真正见效。",
           "freeLink": ""
         },
         {
           "id": "d599cfdc",
           "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
           "zh": "LiteCa：面向扩散模型加速的内存高效特征缓存",
-          "summary": "如果你想加速扩散模型推理，却被特征缓存的显存开销卡住，这个方案主打省内存，值得看看有没有机会替换掉现有的缓存策略",
+          "summary": "如果你想给扩散模型推理提速又卡在显存上，这类特征缓存方案是低成本路线，重点看它在省内存的同时掉了多少质量",
           "source": "arXiv",
           "url": "http://arxiv.org/abs/2612.06318v1",
           "category": "paper",
@@ -67,14 +67,14 @@
           "time": "12月4日 02:59 · 凌晨",
           "author": "Mian-Heng Shan, Cheng-De Fan 等",
           "body": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level features and their historical states introduces substantial cache memory overhead. To solve this problem, we propose LiteCa, a training-free and plug-and-play memory-efficient feature caching framework. We observe that the Adaptive Layer Normalization (AdaLN) modulation parameters exhibit a low-rank structure, enabling LiteCa to build a more compact cache representation with an adjustable rank for different memory budgets. We further introduce Test-Time Correction to improve generation quality without changing the original forecasting method. Experiments on recent DiT models show that LiteCa reduces feature-cache memory by 90-99% compared with module-level caching, while improving both inference speed and generation quality and achieving state-of-the-art performance. Project page: https://samynhn.github.io/LiteCa/",
-          "bodyZh": "特征缓存（feature caching）这招，就是让扩散 Transformer（Diffusion Transformers，简称 DiTs）跑得更快：它会在不同时间步（timestep）之间，把中间层特征重复利用起来。最近，基于预测（forecasting）的那类方法发现，模块特征在不同时间步之间的变化有规律可循，所以可以对时间维度做外推，来预测特征。但麻烦的是，要把模块级的特征和它们的历史状态都存下来，缓存内存的开销就相当大。为了解决这个问题，我们提出了 LiteCa——一个不用训练、即插即用、还很省内存的特征缓存框架。我们发现，自适应层归一化（Adaptive Layer Normalization，AdaLN）的调制参数呈现低秩（low-rank）结构，因此 LiteCa 能用更紧凑的方式来表示缓存，而且秩（rank）还能调整，以便应对不同的内存预算。我们还引入了测试时校正（Test-Time Correction），在不改动原有预测方法的前提下，进一步提升生成质量。在最近的几款 DiT 模型上做的实验显示：跟模块级缓存相比，LiteCa 能把特征缓存的内存占用降低 90% 到 99%，同时推理速度更快、生成质量更好，达到了当前最优（state-of-the-art）的水平。项目主页：https://samynhn.github.io/LiteCa/",
+          "bodyZh": "特征缓存（feature caching）能让扩散Transformer（DiTs）跑得更快，办法就是在不同时间步之间复用中间特征。最近，基于预测的方法发现，模块特征在各个时间步上的变化是有规律可循的，因此可以对时间维度做外推，提前预测出后续特征。但问题也随之而来：要把模块级特征和它们的历史状态都存下来，缓存内存的开销相当大。为了解决这个问题，我们提出了 LiteCa，一个免训练、即插即用、还特别省内存的特征缓存框架。我们观察到，自适应层归一化（AdaLN）的调制参数呈现出低秩结构，于是 LiteCa 能以一种更紧凑的方式来表示缓存，而且秩（rank）可以调，方便适配不同的内存预算。我们还引入了测试时校正（Test-Time Correction），在不改动原有预测方法的前提下把生成质量提上去。在近期几个 DiT 模型上的实验显示，和模块级缓存相比，LiteCa 把特征缓存的内存占用降低了 90% 到 99%，同时推理速度和生成质量双双提升，达到了目前的最优水平（state-of-the-art）。项目主页：https://samynhn.github.io/LiteCa/",
           "freeLink": ""
         },
         {
           "id": "93b4b6a5",
           "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
-          "zh": "50 GPU 小时内从零训练高表现力的视频扩散世界模型",
-          "summary": "如果你被视频世界模型的训练成本劝退，这篇用不到 50 GPU 小时从零训练的结果，意味着小团队也能自己复现一个世界模型",
+          "zh": "50 GPU 小时内从零训练高表现力视频扩散世界模型",
+          "summary": "如果你以为视频世界模型只有大厂烧得起卡，这个\"50 GPU 小时从零训\"的结论值得你亲自复现一遍再信",
           "source": "arXiv",
           "url": "http://arxiv.org/abs/2612.06312v1",
           "category": "paper",
@@ -82,14 +82,14 @@
           "time": "12月4日 02:59 · 凌晨",
           "author": "Jerry Xiong, Ying Shen 等",
           "body": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-source research to fine-tuning of existing models or inference-time approaches with limited flexibility. In this work, we introduce WDDQ, a computationally efficient training recipe for a world model for Minecraft. In particular, we develop an autoencoder with a highly compressed latent space, a high-fidelity causal diffusion decoder, and a world model architecture combining an efficient masked predictor with a diffusion model that generates latent frames conditional on predictor outputs. Using this recipe, we train a world model that outperforms existing open-source models while training from scratch using less than 50 GPU hours. Unlike prior work, we accomplish this without distilling pretrained visual encoders, overfitting on specific scenes, or leveraging privileged information about 3D positions or geometry",
-          "bodyZh": "自回归视频扩散（autoregressive video diffusion）已经成了一种很有前景的办法，可以用来训练表达力强的世界模型（world models），让它们模拟动态环境里的复杂交互。但问题是，现有的视频扩散模型（video diffusion models）训练成本通常特别高，这往往让开源研究只能停留在微调现有模型，或者用灵活性有限的推理时方法（inference-time approaches）。在这项工作里，我们提出了 WDDQ，这是一套计算效率很高的训练方案，用来训练《我的世界》（Minecraft）的世界模型。具体来说，我们做了一个潜在空间（latent space）高度压缩的自编码器（autoencoder）、一个高保真因果扩散解码器（causal diffusion decoder），还有一个世界模型架构，把高效的掩码预测器（masked predictor）和扩散模型结合起来，让扩散模型根据预测器的输出生成潜在帧（latent frames）。用这套方案，我们从零开始训练，只花了不到 50 个 GPU 小时（GPU hours），训练出来的世界模型表现就超过了现有开源模型。和以往工作不同的是，我们做到这些，既不靠蒸馏预训练视觉编码器（pretrained visual encoders），也不靠对特定场景过拟合（overfitting），更没有利用三维位置或几何（3D positions or geometry）这类特权信息（privileged information）。",
+          "bodyZh": "自回归视频扩散（autoregressive video diffusion）已经成了一条挺有前景的路子，用来训练那种表现力很强的世界模型（world models），让它们能模拟动态环境里的复杂互动。不过，现有的视频扩散模型（video diffusion models）训练起来通常特别烧钱，这就常常让开源研究只能去微调现成模型，或者搞一些灵活性有限的推理阶段办法。这次我们推出了 WDDQ，一套给《我的世界》（Minecraft）世界模型用的、算力上很省的训练方案。具体来说，我们做了一个潜空间（latent space）压缩得非常狠的自编码器（autoencoder），一个高保真的因果扩散解码器（causal diffusion decoder），还有一个世界模型架构，把高效的掩码预测器（masked predictor）和扩散模型（diffusion model）结合起来——后者会根据预测器的输出生成潜帧（latent frames）。用这套方案，我们从零开始训练，花了不到 50 个 GPU 小时（GPU hours），训出来的世界模型比现有开源模型还能打。跟之前的工作不一样，我们做到这一点，没有去蒸馏预训练的视觉编码器（pretrained visual encoders），没有在特定场景上过拟合，也没有用上关于 3D 位置或几何（3D positions or geometry）的特权信息（privileged information）。",
           "freeLink": ""
         },
         {
           "id": "439a7e37",
           "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
-          "zh": "面向 VLA 模型失败预测的内省特征",
-          "summary": "如果你准备把 VLA 模型部署到真机上，这篇用模型自身内部特征提前判断\"我快失败了\"，是降低试错风险的一个入手点",
+          "zh": "用于 VLA 模型失败预测的\"内省\"特征",
+          "summary": "如果你要把 VLA 模型放到真机上跑，能提前预判它什么时候会失败，比它偶尔成功一次更有价值",
           "source": "arXiv",
           "url": "http://arxiv.org/abs/2612.06308v1",
           "category": "paper",
@@ -97,14 +97,14 @@
           "time": "12月4日 02:59 · 凌晨",
           "author": "Ziyao Shangguan, Ann Song 等",
           "body": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of relationships among internal signals, such as attention weights, value vectors, and hidden states, and their evolution during execution remains underexplored. We hypothesize that these patterns can support early and accurate prediction of a VLA's eventual failure. To capture these patterns, we introduce WAIT features, a set of hypothesis-driven introspective features organized around four categories: World Sensitivity, Attention-Attribution Agreement, Internal Coordination, and Temporal Consistency. We then learn temporal patterns over these features using episode-level outcome labels. Across three policy families and two LIBERO-based task settings, our models predict failures earlier and more accurately than existing methods and generalize to unseen tasks.",
-          "bodyZh": "现在做视觉-语言-动作模型（vision-language-action models, VLAs）的失败预测，现有方法主要靠策略的输入、输出和潜在表征（latent representations）里的信息。但内部信号之间的关系，比如注意力权重（attention weights）、值向量（value vectors）、隐藏状态（hidden states），以及它们在执行过程中怎么变化，这些信息的预测价值还没被充分挖掘。我们猜想，这些模式能帮我们更早、更准地预测一个VLA最终会不会失败。为了抓住这些模式，我们提出了WAIT特征（WAIT features），这是一组由假设驱动的内省特征（hypothesis-driven introspective features），分成四类：世界敏感性（World Sensitivity）、注意力-归因一致性（Attention-Attribution Agreement）、内部协调（Internal Coordination）和时间一致性（Temporal Consistency）。然后，我们用回合级结果标签（episode-level outcome labels）在这些特征上学习时间模式。在三个策略家族（policy families）和两个基于LIBERO的任务设置里，我们的模型比现有方法更早、更准地预测失败，还能泛化到没见过的任务上。",
+          "bodyZh": "现在做视觉-语言-动作模型（VLA）失败预测的方法，基本都靠策略输入、输出和潜在表示（latent representations）里的信息。但模型内部信号之间的关系——比如注意力权重（attention weights）、值向量（value vectors）、隐藏状态（hidden states）——以及它们在执行过程中怎么变化，到底有多大预测价值，目前还没怎么被挖透。我们推测，这些模式能帮我们更早、更准地判断一个VLA最终会不会失败。为了抓住这些模式，我们提出了WAIT特征（WAIT features），这是一组由假设驱动的内省特征（introspective features），分成四类：世界敏感性（World Sensitivity）、注意力-归因一致性（Attention-Attribution Agreement）、内部协调性（Internal Coordination）和时间一致性（Temporal Consistency）。然后，我们用回合级结果标签（episode-level outcome labels）来学习这些特征随时间变化的模式。在三类策略系列（policy families）和两个基于LIBERO的任务设置上，我们的模型比现有方法预测得更早、更准，还能泛化到没见过的任务。",
           "freeLink": ""
         },
         {
           "id": "e8c8974f",
           "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
-          "zh": "MINDI：视觉基础模型中缺失的\"实例维度\"",
-          "summary": "如果你的下游任务需要区分图中一个个具体实例，而不是笼统的语义分割，这篇指出了现有视觉基础模型在哪个维度上存在缺口",
+          "zh": "MINDI：视觉基础模型中被忽略的\"实例\"维度",
+          "summary": "如果你默认视觉基础模型的输出已经够用，这篇提醒你它在实例级区分上可能一直是缺的，做下游任务前先补这一课",
           "source": "arXiv",
           "url": "http://arxiv.org/abs/2612.06304v1",
           "category": "paper",
@@ -112,14 +112,14 @@
           "time": "12月4日 02:59 · 凌晨",
           "author": "Florent Chiaroni, Ola Ahmad",
           "body": "Modern visual foundation models have demonstrated remarkable semantic representation capabilities. Yet, their dense features often lack the instance-level discrimination needed to separate individual objects, particularly those belonging to the same category. As a result, extracting instance-level predictions from frozen backbones commonly requires sophisticated task-specific decoders. We challenge this paradigm with MINDI, a representation-learning framework that explicitly incorporates category-agnostic instance discrimination into visual foundation models while preserving their semantic capabilities. By jointly optimizing instance discrimination and semantic knowledge distillation, MINDI learns complementary representations within a single backbone. Extensive experiments across six diverse benchmarks (COCO, PASCAL VOC, Cityscapes, ADE20K, LVIS, and iSAID) demonstrate improved instance separability and successful transfer to unseen categories and visual domains, while retaining competitive semantic quality. MINDI-L/16 substantially improves instance ARI over the original DINOv3-L/16 by 20.7 points on LVIS novel, whose vocabulary comprises 1,124 categories, all unseen during MINDI supervision. Crucially, the resulting frozen features support effective instance segmentation through a non-parametric procedure, without a learned downstream decoder or gradient-based adaptation. This direct usability underscores the value of learning instance-discriminative structure within the backbone itself. Code will be made publicly available.",
-          "bodyZh": "现在的视觉基础模型（visual foundation models）已经展现出很强的语义表征能力（semantic representation capabilities）。但它们的稠密特征（dense features）往往缺少把一个个物体分开所需的实例级区分能力（instance-level discrimination），尤其是同一类别的不同物体。结果就是，想从冻结骨干网络（frozen backbones）里直接拿到实例级预测，通常得配上复杂的任务专用解码器（task-specific decoders）。我们提出 MINDI 来挑战这套范式：这是一个表征学习框架（representation-learning framework），会把与类别无关的实例区分（category-agnostic instance discrimination）明确塞进视觉基础模型，同时保留模型原有的语义能力。通过联合优化实例区分和语义知识蒸馏（semantic knowledge distillation），MINDI 能在同一个骨干网络里学到互补表征（complementary representations）。在六个不同基准（benchmarks）——COCO、PASCAL VOC、Cityscapes、ADE20K、LVIS 和 iSAID——上的大量实验表明，它提升了实例可分性（instance separability），也能成功迁移到没见过的类别和视觉领域，同时语义质量仍有竞争力。在 LVIS novel 上，MINDI-L/16 的实例 ARI（Adjusted Rand Index）比原始 DINOv3-L/16 高出 20.7 个点；LVIS novel 的词表包含 1,124 个类别，而这些类别在 MINDI 的监督过程中全都没出现过。更关键的是，最后得到的冻结特征靠一套非参数流程（non-parametric procedure）就能有效做实例分割（instance segmentation），不需要学一个下游解码器（downstream decoder），也不需要基于梯度的适配（gradient-based adaptation）。这种直接可用性说明：在骨干网络本身里学出有实例判别力的结构（instance-discriminative structure），是很有价值的。代码之后会公开。",
+          "bodyZh": "现在这些视觉基础模型（visual foundation models）已经展现出很强的语义表征能力（semantic representation capabilities）。但它们输出的稠密特征（dense features）往往缺少实例级判别（instance-level discrimination），很难把一个个单独物体分开，尤其是同一类里的不同物体。结果就是，想从冻结骨干网络（frozen backbones）里直接拿到实例级预测，通常得配上很复杂的任务专用解码器（task-specific decoders）。我们用一个叫 MINDI 的表征学习框架（representation-learning framework）来挑战这套范式：它在保留语义能力的同时，把类别无关的实例判别（category-agnostic instance discrimination）明确塞进视觉基础模型里。通过同时优化实例判别和语义知识蒸馏（semantic knowledge distillation），MINDI 在单一骨干（single backbone）里学到了互补表征（complementary representations）。在六个不同基准（benchmarks）——COCO、PASCAL VOC、Cityscapes、ADE20K、LVIS 和 iSAID——上的大量实验表明，实例可分性（instance separability）提高了，还能成功迁移到未见类别（unseen categories）和未见视觉域（visual domains），同时语义质量（semantic quality）也保持有竞争力。MINDI-L/16 在 LVIS novel 上把实例 ARI（instance ARI）比原始 DINOv3-L/16 大幅提高了 20.7 个点；这个数据集的词表有 1,124 个类别，而且这些类别在 MINDI 监督时全都没见过。关键的是，最后得到的冻结特征能通过一个非参数流程（non-parametric procedure）直接做有效的实例分割，不需要学一个下游解码器（downstream decoder），也不需要基于梯度的适配（gradient-based adaptation）。这种直接可用性，正说明在骨干本身里学出实例判别结构（instance-discriminative structure）很有价值。代码会公开。",
           "freeLink": ""
         },
         {
           "id": "72c9f423",
           "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
           "zh": "扩散生成模型中的自我强化式创造力",
-          "summary": "如果你嫌扩散模型生成的内容总是\"平均脸\"、缺乏新意，这篇的自强化思路给提升生成多样性提供了一个可借鉴的方向",
+          "summary": "如果你担心生成模型越训越\"同质化\"，这篇讨论的是让模型自己把多样性推上去的思路，但要留意\"创造力\"是怎么被量化的",
           "source": "arXiv",
           "url": "http://arxiv.org/abs/2612.06302v1",
           "category": "paper",
@@ -127,7 +127,7 @@
           "time": "12月4日 02:58 · 凌晨",
           "author": "Maya Vishnevsky, Shelly Golan 等",
           "body": "Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models can synthesize images that appear to generalize beyond the training data, their creative capacity remains limited. In this paper, we present a method for fine-tuning a diffusion model to generate highly creative image samples that extend beyond its initial output distribution. This is achieved by rewarding the model for generating images that are perceptually distant from its original outputs, using a distance function derived from the model itself. At the same time, we keep its distribution close to the pre-trained one through a KL penalty. Despite using no external supervision or reward functions, our model preserves the pre-trained model's image quality while producing highly novel samples. We further show that existing reinforcement-learning methods for diffusion-model post-training can fine-tune such models directly, as they optimize KL-regularized reward objectives of the same form. These off-the-shelf methods can therefore use the model's own novelty signal to amplify its creative capacity, making the process self-reinforcing. We demonstrate our method across settings ranging from a simple two-dimensional distribution and unconditional MNIST generation to a large-scale text-to-image model. Across these domains, the fine-tuned models produce outputs that depart from the typical generations of their pretrained counterparts while preserving coherent structure. The resulting models generate such outputs through standard sampling, eliminating the need for per-sample optimization or specialized inference-time steering.",
-          "bodyZh": "大家通常认为，创造力（creativity）就是产出既新颖又有意义的内容。现有的扩散模型（diffusion models）虽然能合成一些看起来超出训练数据的图像，但它们的创造能力仍然有限。在这篇论文里，我们提出了一种方法，用来微调（fine-tuning）扩散模型，让它生成高度有创意、能突破最初输出分布（output distribution）的图像样本。具体做法是：奖励模型生成那些在感知上和它原来输出差别很大的图像，而这个距离函数（distance function）是从模型自身推导出来的。同时，我们通过KL惩罚（KL penalty）让它的分布贴近预训练模型（pre-trained model）的分布。尽管没有用任何外部监督或奖励函数（reward functions），我们的模型还是能在保持预训练模型画质的同时，产出非常新颖的样本。我们还进一步说明，现有用于扩散模型后训练（post-training）的强化学习方法（reinforcement-learning methods）可以直接微调这类模型，因为它们优化的就是同一种形式的KL正则化奖励目标（KL-regularized reward objectives）。所以这些现成方法（off-the-shelf methods）可以利用模型自身的新颖性信号（novelty signal）来放大它的创造力，让整个过程形成自我强化（self-reinforcing）。我们在多种场景里展示了这个方法，从简单的二维分布（two-dimensional distribution）、无条件MNIST生成（unconditional MNIST generation），一直到大规模文本到图像模型（text-to-image model）。在这些领域里，微调后的模型产出的结果会偏离预训练对应模型常见的生成结果，同时还能保持结构连贯（coherent structure）。最终得到的模型可以通过标准采样（standard sampling）生成这类输出，不需要逐样本优化（per-sample optimization），也不需要专门的推理时引导（inference-time steering）。",
+          "bodyZh": "大家通常觉得，创造力就是做出既新鲜又有意义的内容。现有的扩散模型（diffusion models）虽然能合成看起来超出训练数据的图像，但它们的创造力还是有限。在这篇论文里，我们提出一种方法，通过微调（fine-tuning）扩散模型，让它生成比最初输出分布（output distribution）更有创造力的图像样本。具体做法是：用模型自己推导出的距离函数（distance function），奖励它生成在感知上远离原始输出的图像；同时用KL惩罚（KL penalty）把它的分布拉得接近预训练版本。虽然没用任何外部监督或奖励函数，我们的模型在保持预训练模型图像质量的同时，能生成非常新颖的样本。我们还进一步说明，现有那些用于扩散模型后训练（post-training）的强化学习（reinforcement-learning）方法，其实可以直接微调这类模型，因为它们优化的就是同样形式的KL正则化奖励目标（KL-regularized reward objectives）。所以这些现成方法能用模型自身的新颖性信号来放大它的创造力，让整个过程自我强化（self-reinforcing）。我们在多种场景里展示了这个方法，从简单的二维分布（two-dimensional distribution）和无条件MNIST生成（unconditional MNIST generation），一直到大规模文本到图像模型（large-scale text-to-image model）。在这些领域里，微调后的模型生成结果会偏离预训练模型常见的输出，同时还能保持连贯结构。而且这些模型通过标准采样（standard sampling）就能生成这样的输出，不需要逐样本优化（per-sample optimization），也不需要专门的推理时引导（inference-time steering）。",
           "freeLink": ""
         }
       ]
