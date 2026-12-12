@@ -1,20 +1,20 @@
 {
-  "date": "2026年12月11日星期五",
-  "dayOfWeek": "2026年12月11日星期五",
+  "date": "2026年12月12日星期六",
+  "dayOfWeek": "2026年12月12日星期六",
   "isWeekly": false,
   "categories": [
     {
       "key": "paper",
       "icon": "📄",
       "name": "前沿论文",
-      "commentary": "这批论文聚焦Agent能力评测与自动化研究、视频与具身知识的落地表示，以及推理模型压缩的失效机制。",
+      "commentary": "这批论文集中在Agent能力边界评测、多模态与物理世界知识落地，以及推理模型和增量学习的训练机制反思。",
       "articleCount": 8,
       "articles": [
         {
           "id": "48a6e93e",
           "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
-          "zh": "MI-MMSearch：面向多图视觉中心的多模态Agent搜索基准",
-          "summary": "如果你在做多模态搜索或Agent，这个benchmark提醒你——模型在多图、以视觉为核心的检索上还远没到能用的程度",
+          "zh": "MI-MMSearch：面向多模态Agentic搜索的多图像视觉中心基准",
+          "summary": "如果你在做多模态检索或Agent搜索，这个benchmark提醒你——现有评测大多只看单图，多图推理才是真正的难点",
           "source": "arXiv",
           "url": "http://arxiv.org/abs/2612.17347v1",
           "category": "paper",
@@ -22,14 +22,14 @@
           "time": "12月11日 02:59 · 凌晨",
           "author": "Kartik Narayan, Tian Cao 等",
           "body": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed largely in the textual domain. Likewise, most data generation pipelines remain text-centric, using images primarily as retrieval cues rather than integral components of reasoning. This setup fails to capture challenges such as cross-image evidence aggregation, visual disambiguation, and reasoning over distributed visual context. To quantify these limitations, we introduce MI-MMSearch, a benchmark of 339 questions spanning 1-image, 2-image, and 3-image settings. Our tasks require joint reasoning over interconnected visual and textual evidence distributed across multiple images and external knowledge sources, preventing reliance on single-image or text-only shortcuts. The evaluations of state-of-the-art multimodal search agents on our benchmark reveals significant performance degradation as image cardinality increases, exposing failures in cross-image grounding, planning, and multimodal tool use. These findings highlight the need for deeper integration of visual evidence in future MLLM-based research agents.",
-          "bodyZh": "多模态大语言模型（Multimodal large language models, MLLMs）现在已经能借助外部搜索工具来做视觉问答（visual question answering）了。但现有的多模态深度研究系统（multimodal deep research systems）在多模态推理上还比较浅。现在的基准测试（benchmarks）通常只靠一张图，之后检索（retrieval）和推理（reasoning）基本都在文本领域（textual domain）里进行。同样，大多数数据生成流程（data generation pipelines）还是以文本为中心，图片主要是拿来当检索线索，而不是推理里不可分割的一部分。这种设计根本覆盖不了跨图像证据聚合（cross-image evidence aggregation）、视觉消歧（visual disambiguation），以及基于分布式视觉上下文（distributed visual context）做推理这些难题。为了量化这些局限，我们提出了 MI-MMSearch，一个包含 339 个问题的基准，覆盖单图、双图和三图设置（1-image, 2-image, and 3-image settings）。我们的任务要求把分布在多张图片和外部知识源里、彼此关联的视觉和文本证据放在一起做联合推理，避免靠单图或纯文本的捷径。用当前最先进的多模态搜索智能体（multimodal search agents）在我们的基准上做评测，结果显示：图片数量一增加，性能就明显下降，暴露出它们在跨图像证据定位（cross-image grounding）、规划（planning）和多模态工具使用（multimodal tool use）上会掉链子。这些发现说明，未来的基于 MLLM 的研究智能体（MLLM-based research agents）需要更深入地把视觉证据整合进来。",
+          "bodyZh": "多模态大语言模型（MLLMs）现在已经能借助外部搜索工具来做视觉问答（visual question answering）了。可问题是，现有的多模态深度研究系统（multimodal deep research systems）在多模态推理上还比较浅。现在的评测基准（benchmark）大多只用一张图，后面的检索和推理基本都在文本层面打转。同样，大多数数据生成流程（data generation pipelines）也还是以文本为中心，图片主要被当成检索线索（retrieval cues），而不是推理中不可分割的一部分。这种设置根本覆盖不了跨图片证据汇总（cross-image evidence aggregation）、视觉消歧（visual disambiguation）、以及基于分散视觉上下文（distributed visual context）做推理这些难点。为了量化这些局限，我们推出了 MI-MMSearch，一个包含339个问题的基准，覆盖单图、双图和三图三种设置。我们的任务要求模型把分散在多张图片和外部知识源里、彼此关联的视觉与文本证据放在一起联合推理，没法靠单图或纯文本的捷径混过去。拿这个基准去测当前最先进的多模态搜索智能体（multimodal search agents），会发现随着图片数量（image cardinality）增加，性能明显下滑，暴露出它们在跨图片证据对齐（cross-image grounding）、规划（planning）和多模态工具使用（multimodal tool use）上的明显短板。这些发现说明，未来基于MLLM的研究智能体（MLLM-based research agents）需要把视觉证据更深入地整合进来。",
           "freeLink": ""
         },
         {
           "id": "2f73d27b",
           "title": "Agentic Video Motion Editing with Point Tracks",
           "zh": "基于点轨迹的Agentic视频运动编辑",
-          "summary": "如果你想改的是视频里物体的运动轨迹而不是整段重生成，这条把点轨迹做成了可编辑的中间表示",
+          "summary": "如果你想改视频里物体的运动轨迹而不是整段重生成，这套点轨迹加Agent的思路值得先看一眼",
           "source": "arXiv",
           "url": "http://arxiv.org/abs/2612.17336v1",
           "category": "paper",
@@ -37,14 +37,14 @@
           "time": "12月11日 02:59 · 凌晨",
           "author": "Cheng-De Fan, Mian-Heng Shan 等",
           "body": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and video generation models struggle with these tasks. We present an agentic framework for text-driven video motion editing. First, a coding agent measures the motion of the source video as point tracks with vision tools and writes code that turns these source tracks into target tracks for the prompt. We then use a track-conditioned video-to-video model to generate the edited video. The target tracks specify where each tracked point moves, so the model follows the edit instead of inferring it from text. The unchanged tracks preserve the rest of the scene. Finally, a fresh session of the agent reviews the result and, if the user approves, revises the tracks. Experiments on edits to actions, interactions, and physical events show that our method improves edit accuracy and preservation compared with open video editors and commercial video generation models. Project page: https://agentic-video-motion-editing.github.io/",
-          "bodyZh": "很多视频剪辑改的是“发生了什么”，而不是“画面长啥样”：比如一次传球得传到另一名球员脚下，或者一球把十个保龄球瓶全击倒。这种运动编辑（motion edits）既要改动作和它们引发的事件，又得让视频里其他部分保持原样。可现有的基于指令的编辑器（instruction-based editors）和视频生成模型（video generation models）干这类活儿还挺吃力。我们提出了一个智能体框架（agentic framework），用来做文本驱动的视频运动编辑（text-driven video motion editing）。首先，一个编码智能体（coding agent）用视觉工具（vision tools）把源视频里的运动测量成点轨迹（point tracks），再写代码把这些源轨迹变成符合提示词的目标轨迹（target tracks）。然后，我们用轨迹条件化的视频到视频模型（track-conditioned video-to-video model）来生成编辑后的视频。目标轨迹规定了每个被跟踪的点该往哪儿走，所以模型是照着编辑走，而不是从文字里猜。没被改动的轨迹则保住场景的其他部分。最后，智能体开一个新会话（fresh session）来检查结果；如果用户点头，再修改轨迹。在动作、交互和物理事件的编辑实验里，我们的方法比开源视频编辑器（open video editors）和商业视频生成模型（commercial video generation models）编辑得更准、保留得更好。项目主页：https://agentic-video-motion-editing.github.io/",
+          "bodyZh": "很多视频编辑，改的是“发生了什么”，而不是“画面看起来怎么样”：比如一次传球得传到另一名球员那儿，或者一个球得把十个保龄球瓶全打倒。这类动作编辑（motion edits）必须改变动作以及动作引发的事件，同时让视频其他部分保持原样。可现有的基于指令的编辑器（instruction-based editors）和视频生成模型，干这类活儿都挺吃力。我们提出了一套由文本驱动视频动作编辑的智能体框架（agentic framework）。首先，一个编程智能体（coding agent）会用视觉工具把源视频里的运动测量成点轨迹（point tracks），再写代码把这些源轨迹变成符合提示词要求的目标轨迹。接着，我们用一种以轨迹为条件的视频到视频模型（track-conditioned video-to-video model）来生成编辑后的视频。目标轨迹规定了每个被跟踪的点该往哪儿走，所以模型是照着编辑走，而不是从文字里猜。没变的轨迹则帮我们把场景其他部分保住。最后，智能体会开一个新的会话（fresh session）检查结果；如果用户认可，再修改轨迹。我们在动作、交互和物理事件的编辑上做了实验，结果表明，和开源视频编辑器以及商用视频生成模型相比，我们的方法在编辑准确度和原有内容保持上都更好。项目主页：https://agentic-video-motion-editing.github.io/",
           "freeLink": ""
         },
         {
           "id": "bac9b4fe",
           "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
           "zh": "Mini-Frontier-Lab：Agent能否自动化AI研究并从零训练语言模型？",
-          "summary": "如果你在赌\"AI自己做研究\"，这篇给了一个从零训练模型的端到端试验场，也顺手量出了Agent现在卡在哪一步",
+          "summary": "如果你在吹\"Agent能做科研\"，这篇给了一个从零训模型的闭环测试，先看它卡在哪一步再下结论",
           "source": "arXiv",
           "url": "http://arxiv.org/abs/2612.17333v1",
           "category": "paper",
@@ -52,14 +52,14 @@
           "time": "12月11日 02:59 · 凌晨",
           "author": "Jiacheng Zhu, Yuxiang Wei 等",
           "body": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access. We introduce Mini-Frontier-Lab (MFL), a benchmark that emulates the development loop of frontier models. Our benchmark consists of 29 long-horizon, open-ended research tasks on large-scale architectures, realistic LLM training stacks and an 8-GPU node. Key to the realism and difficulty of the benchmark is \\emph{chain-of-environments}, where an agent carries its deliverable from one task into the next, an evaluation setup that mirrors the full R\\&amp;D cycle of frontier models. For instance, in the ``full-loop'' setting, we take 5 of the 29 tasks, on pre-training, mid-training, SFT, RL and RLHF, and evaluate an agent in building an LLM from scratch. We complement each open-ended task with a frontier bar: a level of performance, set by human experts, that an agent must reach to solve the task. We find our benchmark extremely difficult for current models: across 8 frontier models, the best can reach the bar at a rate of 3.4\\% (pass@1). Overall, our benchmark suggests a meaningful gap between current AI capabilities and full RSI.",
-          "bodyZh": "AI系统越来越有能力“造出下一代自己”，让递归自我提升（recursive self-improvement, RSI）从一个想法变成了可以测量的能力。不过，现有大多数针对RSI的基准测试（benchmark）覆盖的场景都很有限，主要盯着小模型和有限的GPU资源。我们推出了Mini-Frontier-Lab（MFL），这是一个模拟前沿模型开发闭环的基准测试。它包含29个长周期、开放式研究任务，围绕大规模架构、贴近真实的大语言模型（LLM）训练栈，以及一台8卡GPU节点展开。让它既真实又难的关键，是“环境链”（chain-of-environments）：智能体要把前一个任务的交付物带到下一个任务里，这种评测方式对应的是前沿模型完整的研发周期。比如在“全流程”（full-loop）设置里，我们从29个任务中挑出5个，分别覆盖预训练（pre-training）、中期训练（mid-training）、监督微调（supervised fine-tuning, SFT）、强化学习（RL）和基于人类反馈的强化学习（RLHF），让智能体从零开始搭一个LLM，并评测它的表现。每个开放式任务我们还配了一条“前沿门槛”（frontier bar）：这是由人类专家设定的性能线，智能体得达到这条线才算把任务解决。我们发现，这个基准对现在的模型来说非常难：在8个前沿模型里，表现最好的那个也只有3.4%的比例（pass@1，一次通过率）能达到门槛。总的来说，这个基准说明，当前AI能力和完整的RSI之间还有一段不小的差距。",
+          "bodyZh": "AI系统现在越来越有能力“造出自己的下一代”，这让递归自我改进（recursive self-improvement, RSI）从一个想法，变成了能拿来衡量的能力。可现有大多数关于RSI的评测基准，覆盖的场景都很有限，主要盯着小模型和有限的GPU资源。我们推出了Mini-Frontier-Lab（MFL），一个模拟前沿模型研发闭环的评测基准。它包含29个长周期、开放式研究任务，面向大规模架构、贴近真实的LLM训练栈，以及一个8卡GPU节点。这个基准之所以真实、之所以难，关键在于“环境链”（chain-of-environments）：智能体要把上一个任务做出来的交付物带到下一个任务里，这种评测方式更接近前沿模型完整的研发周期。比如说，在“全流程”（full-loop）设置里，我们从29个任务中拿出5个，分别对应预训练（pre-training）、中期训练（mid-training）、监督微调（SFT）、强化学习（RL）和基于人类反馈的强化学习（RLHF），来评测智能体能不能从零开始搭出一个LLM。每个开放式任务我们还会配一条“前沿门槛”（frontier bar）：这是人类专家设定的性能线，智能体得达到这条线才算把任务解决。结果我们发现，这个基准对现在的模型来说非常难：在8个前沿模型里，表现最好的那个也只有3.4%的概率能过线（pass@1）。总的来说，这个基准说明，当前AI能力和完整的RSI之间，还有一段很明显的差距。",
           "freeLink": ""
         },
         {
           "id": "34a8ebd2",
           "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
           "zh": "认知时代精神：绘制工具如何影响人类认知的交互式框架",
-          "summary": "如果你做AI产品只盯效率指标，这个框架提醒你工具还会改变人的思考方式，而这部分通常没人度量",
+          "summary": "如果你关心\"工具反过来塑造人\"这件事，这篇给了一个可交互的分析框架，适合做内容时找角度",
           "source": "arXiv",
           "url": "http://arxiv.org/abs/2612.17326v1",
           "category": "paper",
@@ -67,14 +67,14 @@
           "time": "12月11日 02:58 · 凌晨",
           "author": "Nataliya Kosmyna, Eugene Hauptmann 等",
           "body": "Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival currency. Cognitively, there is a tax on all information we input, output, process, keep, remember, and even when we forget. We built tools to help ourselves with all types of cognitive tasks, from students who are learning to older adults living with neurodegenerative diseases such as Alzheimer's or other forms of dementia. The distribution of our cognitive efforts around how we process information splintered starting with the first songs, cave paintings and all the way to the written books, calculators, websites, mobile phones, Large Language Models (LLMs), Brain-Computer Interfaces (BCIs). This work addresses the spectrum of cognitive abilities impacted by use of multitude of our current and future technologies, providing the summary for future cognitive anthropologists to dig deeper. We offer a multidimensional framework to map the impact on human cognition in temporal, attentional, augmentation, diminishment, and other dimensions. Our framework builds upon analysis of over 160 papers and provides an overview of each tool in the proposed framework and its cognitive impact on each age group. Finally, we introduce KChart interactive tool to be able to track the impact on the human cognition and differentiate between multiple tools.",
-          "bodyZh": "人类其实是一个挺脆弱的物种。我们能活下来，靠的是在社会里彼此协作，紧紧依赖我们怎么去理解、预测别人的表现和行为，最后把信息变成了我们的“生存货币”。从认知上说，我们输入、输出、处理、保存、记住，甚至忘记信息，都是有成本的，可以叫“认知税”（cognitive tax）。所以我们造了各种工具，帮自己完成不同类型的认知任务，从正在学习的学生，到患有阿尔茨海默病（Alzheimer's）或其他痴呆症的老年人，都用得上。我们处理信息时，认知投入是怎么一步步被拆开、外移的？从最早的歌曲、洞穴壁画，到后来的书本、计算器、网站、手机、大型语言模型（Large Language Models, LLMs）、脑机接口（Brain-Computer Interfaces, BCIs），一路都是。这项工作关注的是：我们现在和未来的一大堆技术，会影响哪些认知能力、影响范围有多广，也给未来的认知人类学家（cognitive anthropologists）做个总结，方便他们继续深挖。我们提出了一个多维框架（multidimensional framework），从时间、注意力、增强、削弱等维度，来描绘技术对人类认知的影响。这个框架基于对160多篇论文的分析，梳理了框架里每种工具，以及它对不同年龄群体的认知影响。最后，我们介绍了KChart这个交互工具，它可以追踪技术对人类认知的影响，还能把不同工具区分开来看。",
+          "bodyZh": "人类这个物种其实挺脆弱的。我们是在社会里进化到能活下来的：彼此合作，紧紧依赖我们怎么去模拟别人的表现和行为，最后把信息变成了我们的生存货币。从认知上说，我们输入、输出、处理、保存、记住的每一条信息，甚至我们忘掉的东西，都要交一笔“认知税”。我们造工具来帮自己完成各种认知任务，从正在学习的学生，到患有阿尔茨海默病或其他形式痴呆等神经退行性疾病（neurodegenerative diseases）的老年人，都是如此。我们围绕信息处理所投入的认知精力，其分布从最早的歌曲、洞穴壁画开始就不断分化，一路发展到纸质书、计算器、网站、手机、大语言模型（Large Language Models, LLMs）、脑机接口（Brain-Computer Interfaces, BCIs）。这项研究关注的是，我们当前和未来的一大堆技术会影响哪些认知能力、影响范围有多大，也为未来的认知人类学家（cognitive anthropologists）继续深挖提供一份总结。我们提出一个多维框架（multidimensional framework），从时间、注意力、增强、削弱以及其他维度，来描绘技术对人类认知的影响。这个框架建立在160多篇论文的分析之上，并概述了框架里每一种工具，以及它们对不同年龄群体认知的影响。最后，我们介绍一个叫KChart的互动工具，用它来追踪技术对人类认知的影响，并区分不同工具带来的作用。",
           "freeLink": ""
         },
         {
           "id": "f98d2cfe",
           "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
           "zh": "PhysHow：将程序性知识锚定到物理经验",
-          "summary": "如果你想让具身Agent真的\"会做\"而不只是\"会说\"，这篇讲的是怎么把步骤性知识落到物理经验上",
+          "summary": "如果你在做具身智能或操作类任务，这篇讲的是怎么把\"步骤知识\"落到真实物理反馈上",
           "source": "arXiv",
           "url": "http://arxiv.org/abs/2612.17324v1",
           "category": "paper",
@@ -82,14 +82,14 @@
           "time": "12月11日 02:58 · 凌晨",
           "author": "Jieneng Chen, Ruihong Shen 等",
           "body": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to \"rinse the test tube,\" but not that water enters only beneath the running spout or that a filled tube spills when tilted, details a robot can learn only by trying. We present PhysHow, which grounds written procedures into simulation environments where such details become physical experience. From a guide, a coding agent writes the scene, subgoals with safety constraints, and physical interaction rules, and revises them from simulation diagnostics until the environment passes a physical fail-to-pass check. The goal must stay unmet when the robot stays still, and a closed-loop expert must reach it in every sampled scene, so environments are verified without human inspection. PhysHow achieves over 90% physical validity and produces PhysHow-Studio, a collection of 500 environments. Frontier agentic policies achieve at most 28.9% success on the evaluation set, revealing their limited ability to handle the diverse physical tasks. Practice in PhysHow-Studio raises average success across two models on unseen tasks from 25.0% to 37.5%, while expert demonstrations improve a $π_{0.5}$ policy from 0% to 14.5% without human teleoperation. Surprisingly, PhysHow-derived experience also improves real-world robot execution without live human guidance: on tube insertion, two agentic models each succeed in all five trials, compared with three of five for a human-guided baseline, while more than halving mean trial duration. PhysHow paves a way for robots to turn written procedures into physical experience at scale.",
-          "bodyZh": "编程智能体（coding agents）进步特别快，因为每个软件任务都能靠跑测试来检查。可物理操作流程（physical procedures）就没这种检查了。网上有二十多万篇指南会告诉人“把试管涮一下”，但不会告诉你水只会从开着的水龙头下面流进去，也不会告诉你试管装满后一歪就会洒出来——这些细节，机器人只能靠亲手试才能学会。我们提出 PhysHow，它把写好的操作流程落到仿真环境（simulation environments）里，让这些细节变成实打实的物理经验。拿到一份指南后，编程智能体会写出场景、带安全约束（safety constraints）的子目标（subgoals），以及物理交互规则（physical interaction rules），再根据仿真诊断（simulation diagnostics）不断修改，直到这个环境通过物理 fail-to-pass 检查（physical fail-to-pass check）。这个检查要求：机器人不动时目标不能被完成，而一个闭环专家（closed-loop expert）必须在每个采样场景里都能达成目标，这样环境不用人工检查也能验证。PhysHow 的物理有效性（physical validity）超过 90%，还产出了 PhysHow-Studio——一个包含 500 个环境的集合。前沿智能体策略（Frontier agentic policies）在评测集（evaluation set）上最高只有 28.9% 的成功率，说明它们处理各种物理任务的能力还很有限。在 PhysHow-Studio 里练过之后，两个模型在没见过的任务上的平均成功率从 25.0% 提到 37.5%；而专家示范（expert demonstrations）在不需要人类遥操作（human teleoperation）的情况下，把 π0.5 策略（$π_{0.5}$ policy）从 0% 提到 14.5%。更意外的是，从 PhysHow 里得到的经验还能提升真实世界里的机器人执行，而且不需要真人现场引导：在试管插入（tube insertion）任务上，两个智能体模型（agentic models）各自五次全成功，而人类引导基线（human-guided baseline）是五次里成功三次；同时平均试次时长（mean trial duration）还缩短了一半多。PhysHow 为机器人规模化地把书面流程变成物理经验，开出了一条路。",
+          "bodyZh": "编程智能体（coding agent）进步特别快，因为每个软件任务都能靠跑测试来检查。可物理操作流程（physical procedures）没有这种检查。网上有20多万份指南会教人“冲洗试管”，却不会告诉你：只有把试管放到水流正下方，水才进得去；也不会告诉你，装满的试管一歪就会洒——这些细节，机器人只有亲自试了才学得会。我们推出了 PhysHow，它把写下来的流程“落地”到仿真环境里，让这些细节变成能亲手试出来的物理经验。拿到一份指南后，编程智能体会写出场景、带安全约束的子目标，以及物理交互规则，再根据仿真诊断信息反复修改，直到这个环境通过“物理失败转通过”（physical fail-to-pass）检查。检查标准是：机器人原地不动时，目标必须达不成；而在每个抽样场景里，一个闭环专家（closed-loop expert）都必须能达成目标。这样一来，不用人工检查，也能验证环境靠不靠谱。PhysHow 的物理有效性（physical validity）超过90%，还产出了 PhysHow-Studio——一个包含500个环境的集合。最前沿的智能体策略（agentic policies）在评测集上成功率最高只有28.9%，说明它们处理各种物理任务的能力还很有限。在 PhysHow-Studio 里练过之后，两个模型在没见过的任务上的平均成功率从25.0%提到37.5%；而专家示范还能把一个 $π_{0.5}$ 策略从0%提升到14.5%，全程不需要人工遥操作。更意外的是，从 PhysHow 里得到的经验还能提升真机执行效果，而且不用人现场指导：在插试管任务上，两个智能体模型各自五次全成，而人工引导的基线只有五次里成功三次；同时平均每次试验时长还缩短了一半以上。PhysHow 给机器人铺了一条路：把写在纸上的操作流程，大规模变成自己的物理经验。",
           "freeLink": ""
         },
         {
           "id": "11c263c2",
           "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
-          "zh": "自动化仓储中多机器人协同的多目标布局优化",
-          "summary": "如果你在做仓储机器人调度，这篇把仓库布局和协同调度一起优化，而不是先定布局再调算法",
+          "zh": "自动化仓库中多机器人协同的多目标布局优化",
+          "summary": "如果你做仓储机器人调度，这篇把布局和协同一起优化，比只调路径规划更接近真实成本",
           "source": "arXiv",
           "url": "http://arxiv.org/abs/2612.17322v1",
           "category": "paper",
@@ -97,14 +97,14 @@
           "time": "12月11日 02:58 · 凌晨",
           "author": "Yulun Zhang, Ren-jian Wang 等",
           "body": "We study the problem of multi-objective layout optimization for automated warehouses, where hundreds to thousands of robots are coordinated to transport packages from one location to another. Previous works have attempted to optimize the system throughput of warehouses by optimizing their layout (e.g., the physical locations of the storage shelves) while assuming a fixed storage capacity (i.e., the number of storage shelves). However, in practice, storage capacity also significantly affects the operating cost of the warehouse, because a smaller storage capacity requires the warehouse to occupy more land. Importantly, there are trade-offs between the storage capacity and throughput, because a larger storage capacity creates more obstacles for robots, complicating the multi-robot coordination and potentially reducing throughput. In this paper, we generalize the state-of-the-art single-objective layout optimization methods based on Quality Diversity (QD) algorithms to multiple objectives, where we optimize for a Pareto front (PF) of throughput and storage capacity. We show that our optimized PF significantly outperforms vanilla multi-objective optimization algorithms across various robot task distributions, robot coordination algorithms, and layout sizes. We additionally present a Mixed Integer Linear Programming Solver (MILP) that enforces the optimized layout to be biconnected, which helps the downstream coordination algorithm move the robots more effectively. Our code will be publicly available upon acceptance.",
-          "bodyZh": "我们研究的是自动化仓库（automated warehouses）的多目标布局优化（multi-objective layout optimization）问题：在仓库里，几百到几千台机器人要协同起来，把包裹从一个地方运到另一个地方。以前的研究想通过优化仓库布局（比如货架到底摆在哪儿）来提升系统吞吐量（throughput），但前提是假设存储容量（storage capacity）固定，也就是货架数量不变。可实际中，存储容量也会大大影响仓库的运营成本，因为容量越小，仓库就得占更多地。更关键的是，存储容量和吞吐量之间得做权衡：容量越大，机器人遇到的障碍越多，多机器人协同更复杂，吞吐量可能反而下降。这篇论文里，我们把目前基于质量多样性（Quality Diversity, QD）算法的单目标布局优化方法推广到多目标，也就是同时优化吞吐量和存储容量，去找它们的帕累托前沿（Pareto front, PF）。我们证明，在不同的机器人任务分布（robot task distributions）、机器人协同算法（robot coordination algorithms）和布局规模下，我们优化出来的 PF 都明显优于普通的多目标优化算法。另外，我们还提出一个混合整数线性规划求解器（Mixed Integer Linear Programming Solver, MILP），强制让优化后的布局满足双连通（biconnected），这样下游协同算法能更有效地移动机器人。论文录用后，我们的代码会公开。",
+          "bodyZh": "我们研究的是自动化仓库里的多目标布局优化问题：在这种仓库里，少则几百、多则上千台机器人要协同把包裹从一个地方运到另一个地方。之前的工作试图通过优化仓库布局（比如存放货架的物理位置）来提升系统吞吐量（throughput），但前提是假设存储容量（storage capacity，也就是货架数量）是固定的。可现实中，存储容量也会显著影响仓库的运营成本，因为容量越小，仓库就得占用更多土地。更关键的是，存储容量和吞吐量之间存在权衡：容量越大，机器人面前的障碍就越多，多机器人协同会更复杂，吞吐量反而可能下降。在这篇论文里，我们把目前最先进的、基于质量多样性算法（Quality Diversity，QD）的单目标布局优化方法推广到多目标场景，也就是同时优化吞吐量和存储容量，并得到一条帕累托前沿（Pareto front，PF）。我们证明，在各种机器人任务分布、机器人协同算法和布局规模下，我们优化出来的帕累托前沿都明显优于普通的多目标优化算法。此外，我们还提出了一个混合整数线性规划求解器（Mixed Integer Linear Programming Solver，MILP），它能强制优化后的布局满足双连通（biconnected），从而帮助下游协同算法更有效地移动机器人。论文被接收后，我们的代码会公开。",
           "freeLink": ""
         },
         {
           "id": "9cd10be3",
           "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
-          "zh": "作为自动化的On-Policy自蒸馏：推理模型中的思维坍缩何时发生、为何发生",
-          "summary": "如果你在用自蒸馏压缩推理模型的思考链，这篇警告你思维会坍缩，而且触发条件是可预测的",
+          "zh": "同策略自蒸馏作为自动化：推理模型中的\"思考坍缩\"何时发生、为何发生",
+          "summary": "如果你在用自蒸馏压缩推理模型，这篇警告你——省下的token可能省掉的是思考能力本身",
           "source": "arXiv",
           "url": "http://arxiv.org/abs/2612.17319v1",
           "category": "paper",
@@ -112,14 +112,14 @@
           "time": "12月11日 02:57 · 凌晨",
           "author": "Tommaso Green, Ava Batchkala 等",
           "body": "On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task. It has been reported to match or outperform reinforcement learning with verifiable rewards, such as GRPO, while producing much shorter reasoning. However, on some tasks OPSD cuts reasoning so aggressively that accuracy drops sharply, a phenomenon called thinking collapse. Using the framework of usable, or $\\mathcal{V}$-, information, we find that the longer and more relevant to the answer the privileged context is, the more the student shortens its reasoning. Yet this shortening turns into collapse when the privileged context is a model-generated rollout for the task, most strongly the model's own. To explain why, we draw on a classic distinction from cognitive neuroscience between slow, deliberate thinking (controlled) and fast, practised responses (automatic). Like repeated practice, OPSD can make reasoning automatic: the model gains little usable information about the correct answer from its reasoning. Such automatic reasoning no longer matches its effort to the task: it cuts most where the model reasoned longest before training, leading to performance degradation as task difficulty increases, even outside the training domain. We additionally uncover a previously undocumented failure mode of OPSD: students inherit the teacher's trust in context, which makes them easier to misalign when that context is malicious, a risk for robustness and safety. Thinking collapse is thus practice-driven automatisation rather than a training fault.",
-          "bodyZh": "同策略自蒸馏（On-policy self-distillation，OPSD）是一种后训练技术：模型拿一个能额外看到“特权上下文”（privileged context，比如任务的正确答案）的副本当老师，从它那里蒸馏，相当于自己教自己。有报告说，它能追平甚至超过带可验证奖励的强化学习（reinforcement learning with verifiable rewards，比如 GRPO），同时推理过程短得多。但在一些任务上，OPSD 把推理砍得太狠，准确率会猛掉，这叫“思维崩塌”（thinking collapse）。我们用“可用信息”（usable information，也叫 $\\mathcal{V}$-信息）这个框架来看，发现特权上下文越长、和答案越相关，学生模型就把推理缩得越短。可当特权上下文是模型为任务生成的 rollout（推演轨迹），尤其是模型自己生成的那种时，这种缩短就会变成崩塌。为了解释原因，我们借用了认知神经科学里的一个经典区分：慢的、深思熟虑的思考（controlled，受控）和快的、练熟了的反应（automatic，自动）。就像反复练习一样，OPSD 会让推理变“自动”：模型从自己的推理里几乎得不到关于正确答案的可用信息。这种自动推理不再让投入和任务难度匹配：训练前模型推理最长的地方，现在被砍得最狠；结果任务越难，性能越差，甚至训练领域之外也这样。我们还发现了 OPSD 一个此前没被记录过的失效模式：学生会继承老师对上下文的信任；一旦上下文是恶意的，学生就更容易被带偏（misalign），这对鲁棒性和安全性都是风险。所以，思维崩塌本质上是练习驱动的自动化（automatisation），而不是训练故障。",
+          "bodyZh": "同策略自蒸馏（on-policy self-distillation，OPSD）是一种后训练技术：模型自己教自己，办法是从一个被额外喂了“特权上下文（privileged context）”的副本里做蒸馏，比如直接给它这道题的标准答案。有研究说，它的效果能打平甚至超过带可验证奖励的强化学习（比如 GRPO），而且推理过程短得多。但问题是，有些任务上 OPSD 把推理砍得太狠，准确率会断崖式下跌，这种现象叫“思维崩溃（thinking collapse）”。我们借助“可用信息（usable information，也就是 V-信息）”这个框架发现：特权上下文越长、跟答案越相关，学生模型就把推理缩得越短。可一旦特权上下文变成模型为任务生成的 rollout（推理轨迹），尤其是模型自己生成的那种，这种缩短就会变成崩溃。为了解释原因，我们借用了认知神经科学里一个经典区分：慢而费劲的思考（受控，controlled）和快而熟练的反应（自动，automatic）。OPSD 就像反复练习，能让推理变自动：模型从自己的推理里，几乎得不到关于正确答案的可用信息。这种自动推理不再根据任务难度来投入力气：训练前模型在哪儿想得最久，它现在就在哪儿砍得最狠；结果任务越难，表现越差，甚至跑到训练领域之外也一样。我们还发现了 OPSD 一个此前没被记录过的失效模式：学生会继承老师对上下文的信任，于是当上下文有恶意时，学生更容易被带偏——这对鲁棒性和安全性都是风险。所以，思维崩溃本质上是练习驱动的自动化，而不是训练出了故障。",
           "freeLink": ""
         },
         {
           "id": "792045b1",
           "title": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning",
-          "zh": "不回头看的学习：面向域增量学习的球面原型路由与Chebyshev适配",
-          "summary": "如果你做域增量学习又不想存旧数据，这套球面原型路由给了一个不回放旧样本的替代方案",
+          "zh": "不回顾地学习：面向域增量学习的球面原型路由与Chebyshev自适应",
+          "summary": "如果你在做域增量学习又不想存旧数据回放，这篇给了一条免回放的替代路线",
           "source": "arXiv",
           "url": "http://arxiv.org/abs/2612.17312v1",
           "category": "paper",
@@ -127,7 +127,7 @@
           "time": "12月11日 02:56 · 凌晨",
           "author": "Soham Lahiri, Bikash Santra",
           "body": "Domain-incremental learning (DIL) requires adapting to sequential domains without catastrophic forgetting or access to domain identities at inference. We propose ScePA, a rehearsal-free framework that integrates spherical prototype-based domain routing with parameter-efficient continual adaptation. First, our k-nearest-neighbor Domain Spherical Codebooks (kNN-DSC) identify domains by aggregating top-$k$ cosine similarities over spherical prototypes constructed from frozen DINOv3 features. Second, we introduce domain-specific low-rank adaptation of higher-order Chebyshev coefficients in a pretrained Kolmogorov--Arnold Network (ChebyKAN), with GPM-inspired null-space initialization to mitigate cross-domain interference. Third, a regularized shared classifier reduces parameter overhead while limiting forgetting through weight anchoring and cosine constraints. Experiments across six DIL benchmarks demonstrate strong routing and classification performance with limited forgetting. On DomainNet, kNN-DSC achieves $91.01\\%$ routing accuracy and $88.28\\%$ macro-F1, exceeding the strongest baselines by $6.72$ and $8.06$ percentage points, respectively. ScePA achieves oracle/routed average accuracies of $75.45/74.29\\%$, $91.30/91.56\\%$, and $99.54/99.54\\%$ on DomainNet, Office-Home, and PACS, respectively, with oracle accuracy gains of $6.34$, $2.70$, and $0.70$ points over the strongest reported baselines. These results demonstrate the effectiveness of combining explicit domain routing with interference-aware coefficient-space adaptation for rehearsal-free DIL.",
-          "bodyZh": "领域增量学习（Domain-incremental learning, DIL）要求模型能一个接一个地适应新领域，既不能发生灾难性遗忘（catastrophic forgetting），也不能在推理时依赖领域标签（domain identities at inference）。我们提出 ScePA，一个无需回放（rehearsal-free）的框架，把基于球面原型的领域路由和参数高效的持续适配结合起来。首先，我们的 k 近邻领域球面码本（k-nearest-neighbor Domain Spherical Codebooks, kNN-DSC）用冻结的 DINOv3 特征（frozen DINOv3 features）构建球面原型（spherical prototypes），再通过汇总前 k 个余弦相似度（cosine similarities）来识别领域。其次，我们在预训练的 Kolmogorov–Arnold 网络（ChebyKAN）里，对高阶切比雪夫系数（higher-order Chebyshev coefficients）做按领域分开的低秩适配（low-rank adaptation），并用受 GPM 启发的零空间初始化（GPM-inspired null-space initialization）来减轻跨领域干扰（cross-domain interference）。第三，一个带正则化的共享分类器（regularized shared classifier）能减少参数开销，同时通过权重锚定（weight anchoring）和余弦约束（cosine constraints）来限制遗忘。六个 DIL 基准测试（benchmarks）上的实验表明，这套方法在路由和分类上都表现很强，遗忘也控制得不错。在 DomainNet 上，kNN-DSC 的路由准确率（routing accuracy）达到 91.01%，宏平均 F1（macro-F1）达到 88.28%，分别比最强基线高出 6.72 和 8.06 个百分点。ScePA 在 DomainNet、Office-Home 和 PACS 上的 oracle/路由平均准确率（oracle/routed average accuracies）分别达到 75.45/74.29%、91.30/91.56% 和 99.54/99.54%，其中 oracle 准确率比已报告的最强基线分别提升 6.34、2.70 和 0.70 个百分点。这些结果说明，把显式领域路由和能考虑干扰的系数空间适配结合起来，对无需回放的 DIL 很有效。",
+          "bodyZh": "域增量学习 (Domain-incremental learning, DIL) 要求模型能一个接一个地适应新领域，同时不能出现灾难性遗忘 (catastrophic forgetting)，而且推理时还拿不到当前领域身份信息 (domain identities)。我们提出 ScePA，一个无需回放 (rehearsal-free) 的框架，把基于球面原型的领域路由 (spherical prototype-based domain routing) 和参数高效的持续适配 (parameter-efficient continual adaptation) 结合起来。首先，我们的 k 近邻领域球面码本 (k-nearest-neighbor Domain Spherical Codebooks, kNN-DSC) 会基于冻结的 DINOv3 特征 (frozen DINOv3 features) 构建球面原型 (spherical prototypes)，再汇总前 k 个余弦相似度 (cosine similarities) 来判断当前属于哪个领域。其次，我们在预训练的 Kolmogorov--Arnold 网络 (ChebyKAN) 里，对高阶 Chebyshev 系数 (higher-order Chebyshev coefficients) 做按领域区分的低秩适配 (domain-specific low-rank adaptation)，并用受 GPM 启发的零空间初始化 (GPM-inspired null-space initialization) 来减轻跨领域干扰 (cross-domain interference)。第三，我们用一个带正则化的共享分类器 (regularized shared classifier) 来减少参数开销 (parameter overhead)，同时通过权重锚定 (weight anchoring) 和余弦约束 (cosine constraints) 来控制遗忘。在六个 DIL 基准测试 (benchmarks) 上做的实验表明，这套方法路由和分类表现都很强，而且遗忘有限。在 DomainNet 上，kNN-DSC 的路由准确率 (routing accuracy) 达到 91.01%，宏 F1 (macro-F1) 达到 88.28%，分别比最强基线高出 6.72 和 8.06 个百分点。ScePA 在 DomainNet、Office-Home 和 PACS 上分别拿到 75.45/74.29%、91.30/91.56% 和 99.54/99.54% 的 oracle/路由平均准确率 (oracle/routed average accuracies)，其中 oracle 准确率 (oracle accuracy) 比已报告的最强基线分别高出 6.34、2.70 和 0.70 个百分点。这些结果说明，把显式的领域路由 (explicit domain routing) 和能感知干扰的系数空间适配 (interference-aware coefficient-space adaptation) 结合起来，对无需回放的 DIL 确实有效。",
           "freeLink": ""
         }
       ]
