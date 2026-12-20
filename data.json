@@ -1,20 +1,20 @@
 {
-  "date": "2026年12月19日星期六",
-  "dayOfWeek": "2026年12月19日星期六",
+  "date": "2026年12月20日星期日",
+  "dayOfWeek": "2026年12月20日星期日",
   "isWeekly": false,
   "categories": [
     {
       "key": "paper",
       "icon": "📄",
       "name": "前沿论文",
-      "commentary": "这批论文聚焦多模态与3D生成的token与cache效率、可解释性工具化、Agent评测和机器人数据质量。",
+      "commentary": "这批论文集中在\"算力不够用、数据不够好\"两类问题：从embedding降维、KV cache淘汰、边缘端视频生成加速，到Agent视频剪辑评测与机器人数据筛选，都在做效率与筛选的工程化优化。",
       "articleCount": 8,
       "articles": [
         {
           "id": "8af3c32e",
           "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
           "zh": "文本嵌入的事后降维研究",
-          "summary": "如果你在用embedding做检索或聚类，这篇聊的是拿到向量之后再降维到底靠不靠谱",
+          "summary": "如果你在用向量检索或聚类，却苦于embedding维度太高、存储烧钱，这篇讨论的是训练完成后还能不能安全地降维",
           "source": "arXiv",
           "url": "http://arxiv.org/abs/2612.29450v1",
           "category": "paper",
@@ -22,14 +22,14 @@
           "time": "12月18日 02:59 · 凌晨",
           "author": "Konstantinos Kalyfommatos, Andrianos Michail 等",
           "body": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In this work, we present a systematic study of post-hoc dimensionality reduction methods across multiple modern embedding backbones, compression ratios, and downstream tasks. As an additional contribution, we introduce GeoPres, a simple and flexible dimensionality reduction method that explicitly preserves spatial geometry in the form of a linear map directly trained to preserve pairwise distances. Our experiments yield both coarse and fine-grained empirical profiles of different post-hoc dimensionality reductions, highlighting their tradeoffs, and shedding light on which tasks are overall more favorable to compressed embeddings. Specifically, we find that our simple method statistically significantly outperforms the others, on average, including in comparisons against more costly and complex non-post-hoc methods. Overall, our study allows to derive practical recommendations for selecting efficient post-hoc dimensionality reduction techniques in text embedding models.",
-          "bodyZh": "文本嵌入是现代自然语言处理中的核心表示方式，支撑着检索、聚类、分类和语义搜索等任务。然而，嵌入通常有数百甚至数千个维度，在大规模应用中造成了巨大的存储和效率挑战。在这项工作中，我们对多种现代嵌入骨干模型、压缩比例以及下游任务中的事后降维方法进行了系统性研究。作为另一项贡献，我们推出了GeoPres——一种简单灵活的降维方法，它通过直接训练一个线性映射来保留成对距离，从而显式地保持空间几何结构。我们的实验既给出了不同事后降维方法的粗略经验概貌，也提供了细粒度的实证分析，凸显了它们之间的权衡取舍，并揭示了哪些任务总体上更有利于使用压缩后的嵌入。具体来说，我们发现，我们的简单方法在平均意义上统计显著地优于其他方法，包括与成本更高、更复杂的非事后方法的比较。总的来说，我们的研究为在文本嵌入模型中选择高效的事后降维技术提供了实用建议。",
+          "bodyZh": "文本嵌入（Text embeddings）是现代自然语言处理（NLP）里的核心表示方式，能支撑检索、聚类、分类和语义搜索这些任务。但嵌入往往有几百甚至上千个维度，一旦规模上去，存储和效率就会面临很大挑战。在这项工作里，我们对多种现代嵌入骨干模型、不同压缩比例以及下游任务中的事后降维（post-hoc dimensionality reduction）方法做了一次系统研究。另外，我们还提出了一个简单又灵活的方法，叫 GeoPres，它用线性映射（linear map）的形式直接保留空间几何关系，而且这个映射就是直接训练来保持成对距离（pairwise distances）的。我们的实验给出了不同事后降维方法的粗粒度和细粒度经验画像，既突出了它们之间的取舍，也说明了哪些任务总体上更适合使用压缩后的嵌入。具体来说，我们发现，平均来看，我们这个简单方法在统计上显著优于其他方法，甚至跟那些更贵、更复杂的非事后方法（non-post-hoc methods）相比也是如此。总的来说，这项研究可以为在文本嵌入模型中选择高效的事后降维技术提供实用建议。",
           "freeLink": ""
         },
         {
           "id": "6e82a553",
           "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
-          "zh": "用缺陷自适应重锚定在边缘端加速视频世界模型",
-          "summary": "如果你想在端侧跑视频世界模型，这篇给了一个针对生成缺陷做自适应\"重锚\"的加速思路",
+          "zh": "通过缺陷自适应重锚定在边缘端加速视频世界模型",
+          "summary": "如果你想把视频世界模型塞进手机或边缘设备，这篇给出了一个在生成质量不掉的前提下提速的思路",
           "source": "arXiv",
           "url": "http://arxiv.org/abs/2612.29444v1",
           "category": "paper",
@@ -37,14 +37,14 @@
           "time": "12月18日 02:59 · 凌晨",
           "author": "Umair Nawaz, Ufaq Khan 等",
           "body": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchoring Controller (DARC), a training-free method that uses every fresh evaluation twice: as an anchor for predicting complete model outputs, and as feedback on the forecast it replaces. DARC predicts outputs from recent anchors using latent-state and timestep geometry, calibrates this predictor from pre-call forecast errors, and reanchors once accumulated exposure indicates that further prediction is unreliable. It adds no neural evaluation on skipped steps and leaves the native schedule and solver unchanged. Its routing signal tracks the reuse error more closely than those of prior caches (Spearman $ρ{=}0.95$ against each method's own error, versus at most $0.50$, and $0.61$ against a common error, versus at most $0.36$). Across four world-model families and seven benchmarks, DARC is faster and more energy-efficient than prior caches on every family, reaching 2.4-3.0$\\times$ end-to-end speedup with 59-70\\% lower energy on the edge-class Jetson AGX Thor and up to 3.8$\\times$ across five GPU platforms, with near-reference quality. When all caches are tuned to the same speed, DARC stays closest to the unaccelerated model on all seven benchmarks.",
-          "bodyZh": "视频世界模型在采样轨迹上要做很多很贵的神经网络评估（neural evaluations）。缓存能省掉其中一些，但每个近似输出都会让后面的轨迹发生变化，而且偏偏在跳过评估的时候，这个误差还看不出来。我们提出缺陷自适应重锚定控制器（Defect-Adaptive Reanchoring Controller, DARC），这是一种免训练（training-free）的方法，把每次新的评估用两遍：一遍当锚点（anchor），用来预测完整的模型输出；另一遍当反馈，用来评估它替代掉的那个预测。DARC利用最近锚点的潜在状态和时间步几何关系来预测输出，根据调用前的预测误差来校准这个预测器，并且一旦累计暴露量说明继续预测已经不可靠，就重新锚定（reanchoring）。在跳过的步骤上，它不增加神经网络评估，也不改动原生调度和求解器。它的路由信号（routing signal）比之前的缓存更紧密地跟踪复用误差（reuse error）：对每种方法自己的误差，斯皮尔曼相关系数（Spearman ρ）是0.95，而之前最多0.50；对共同误差（common error）是0.61，而之前最多0.36。在四类世界模型家族和七个基准测试（benchmarks）上，DARC在每个家族上都比之前的缓存更快、更节能，在边缘级（edge-class）Jetson AGX Thor上达到2.4到3.0倍的端到端加速（end-to-end speedup），能耗低59%到70%，在五个GPU平台上最高达到3.8倍，同时质量接近参考模型。当把所有缓存都调到相同速度时，DARC在所有七个基准测试上仍然最接近未加速模型。",
+          "bodyZh": "视频世界模型（Video world models）需要沿着采样轨迹（sampling trajectories）做大量昂贵的神经评估（neural evaluations）。缓存（Caching）能跳过其中一些，但每个近似输出都会改变后续轨迹，而且恰好在跳过评估时，它的误差是观察不到的。我们提出缺陷自适应重锚定控制器（Defect-Adaptive Reanchoring Controller，DARC），这是一种免训练方法（training-free method），它把每次新的评估用两次：一次作为锚点（anchor）来预测完整的模型输出，一次作为它替代的那个预测的反馈。DARC利用潜在状态和时间步几何结构（latent-state and timestep geometry）从最近的锚点预测输出，用调用前的预测误差（pre-call forecast errors）校准这个预测器，并且一旦累积的预测暴露表明继续预测不可靠，就重新锚定（reanchors）。它在跳过的步骤上不增加神经评估，原生调度和求解器（native schedule and solver）也保持不变。它的路由信号（routing signal）比之前的缓存更紧密地跟踪复用误差（reuse error）：针对每种方法自身误差的斯皮尔曼相关系数（Spearman ρ）为0.95，而之前最多0.50；针对共同误差为0.61，而之前最多0.36。在四个世界模型家族（world-model families）和七个基准测试（benchmarks）上，DARC在每个家族上都比之前的缓存更快、更节能：在边缘级Jetson AGX Thor（edge-class Jetson AGX Thor）上实现2.4到3.0倍的端到端加速（end-to-end speedup），能耗降低59%到70%；在五个GPU平台（GPU platforms）上最高达到3.8倍加速，同时质量接近参考质量（near-reference quality）。当所有缓存都调到相同速度时，DARC在全部七个基准测试上都最接近未加速模型（unaccelerated model）。",
           "freeLink": ""
         },
         {
           "id": "8d06b76d",
           "title": "Joint Discrete Diffusion",
           "zh": "联合离散扩散",
-          "summary": "如果你在跟进离散扩散模型这条线，这篇把联合建模塞进了离散扩散框架",
+          "summary": "如果你在做文本、图结构这类离散数据的生成，又嫌自回归采样太慢，这篇是纯方法向的硬核内容",
           "source": "arXiv",
           "url": "http://arxiv.org/abs/2612.29437v1",
           "category": "paper",
@@ -52,14 +52,14 @@
           "time": "12月18日 02:59 · 凌晨",
           "author": "Andreas Bjerregaard, Ole Winther",
           "body": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which adds a small linear-chain conditional random field (CRF) head to a frozen diffusion backbone to model the joint distribution over missing tokens with exact full-vocabulary normalization, marginalization, and sampling. Two ideas make this work in practice: a low-rank contextual parameterization of the pairwise transitions that adds little overhead, and a reveal-all objective that scores all missing tokens at once. Standard small-reveal ELBO training rarely reveals neighboring tokens together and therefore weakly supervises token dependence; reveal-all training removes this bottleneck and lets a single head work on any denoising budget. Across four frozen backbones (iLLaDA, Dream, MDLM, and Duo), a single $\\sim$100k-parameter head outperforms native decoding in half the steps ($1.9\\times$ throughput) and matched token entropy. From human text-arena evaluations on iLLaDA, reviewers strongly prefer JoDD over both a $1.7\\times$ slower finetuned model and other joint approaches. Finally, a single cross-domain shared head extends these gains to math and code, matching finetuned accuracy roughly $1.2\\times$ faster --- tasks where sampling multiple tokens per step is inherently difficult.",
-          "bodyZh": "离散扩散语言模型（discrete diffusion language models）能并行生成许多词元，但通常在一个步骤内独立采样每个词元。在步骤数较少时，生成质量会急剧下降，这促使我们需要构建可处理的联合词元分布模型。我们引入了联合离散扩散（Joint Discrete Diffusion，简称JoDD），它在冻结的扩散主干网络（frozen diffusion backbone）上添加了一个小型线性链条件随机场（conditional random field，CRF）头，以精确的全词表归一化、边缘化和采样来建模缺失词元的联合分布。有两个思路让这一方法在实际中可行：一是对成对转移进行低秩上下文参数化，几乎不增加额外开销；二是“全揭示”目标（reveal-all objective），一次性对所有缺失词元进行评分。标准的“小揭示”ELBO训练很少同时揭示相邻词元，因此对词元间依赖关系的监督很弱；“全揭示”训练消除了这一瓶颈，让单个头能在任意去噪预算下工作。在四个冻结主干网络（iLLaDA、Dream、MDLM和Duo）上，一个仅约10万参数的头在 steps 减半的情况下超越了原生解码（吞吐量提升1.9倍），且词元熵相当。在iLLaDA上进行的人类文本竞技场评估中，评审者强烈偏好JoDD，而非一个慢1.7倍的微调模型以及其他联合方法。最后，一个跨领域共享的头将这些增益扩展到了数学和代码任务上，以约1.2倍的速度匹配微调后的准确率——而这些任务恰恰是每步采样多个词元本身就很难的场景。",
+          "bodyZh": "离散扩散语言模型（discrete diffusion language models）能并行生成很多词元（token），但通常一步里每个词元都是独立采样的。步数一少，质量就崩得厉害，所以大家很需要一种能刻画词元联合分布、又算得动的模型。我们提出了联合离散扩散（joint discrete diffusion，JoDD）：在冻结的扩散主干（diffusion backbone）上加一个小型的线性链条件随机场（linear-chain conditional random field，CRF）头，用来建模缺失词元的联合分布，并且能做精确的全词表归一化、边缘化和采样。有两个想法让它在实践中真正可行：一是对成对转移做低秩上下文参数化（low-rank contextual parameterization），额外开销很小；二是“全揭示”目标（reveal-all objective），一次性给所有缺失词元打分。标准的“小揭示”ELBO 训练很少会同时揭示相邻词元，所以对词元之间的依赖监督很弱；“全揭示”训练去掉了这个瓶颈，让一个头能在任意去噪预算下工作。在四个冻结主干（iLLaDA、Dream、MDLM 和 Duo）上，一个约 10 万参数的头，用一半步数就超过了原生解码（吞吐量 1.9 倍），词元熵（token entropy）也匹配。在 iLLaDA 上做的人类文本竞技场（text-arena）评估中，评审明显更偏好 JoDD，而不是一个慢 1.7 倍的微调模型和其他联合方法。最后，一个跨领域共享头（cross-domain shared head）把这种收益扩展到了数学和代码任务上，大约快 1.2 倍就能达到微调后的准确率——而这些任务本来就很难每步采样多个词元。",
           "freeLink": ""
         },
         {
           "id": "a1322be7",
           "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
-          "zh": "FrontierCutBench：面向专业视频剪辑与创作的AI Agent基准测试",
-          "summary": "如果你想验证Agent能不能真干专业剪辑，这个benchmark把评测标准拉到了专业级",
+          "zh": "FrontierCutBench：专业视频剪辑与创作AI Agent基准测试",
+          "summary": "如果你想知道AI Agent离真正能做专业剪辑还差多远，这个benchmark给出了可以量化的答案",
           "source": "arXiv",
           "url": "http://arxiv.org/abs/2612.29424v1",
           "category": "paper",
@@ -67,14 +67,14 @@
           "time": "12月18日 02:58 · 凌晨",
           "author": "Qingle Liu, Chunyu Liu 等",
           "body": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies. We introduce FrontierCutBench, an end-to-end benchmark of 225 real-world tasks across 9 categories spanning everyday post-production on short-to-long audiovisual footage alongside frontier Code2Video and programmatic creation, with editable project delivery and an analyzable evaluation protocol. Tasks are organized into three tiers of ground-truth determinacy: Deterministic tasks graded programmatically against exact targets (L1), Reference-Guided tasks combining reference checks with independent defect deduction (L2), and Open-Ended tasks evaluated through evidence-grounded rubrics calibrated to human judgment (L3). Across 13 evaluated agents, no system reaches 60/100 overall. Manus 2.0 ranks first overall, followed closely by GPT-6.3-astra and Gemini 4 Neon in the leading tier, with clear specialization across creative narrative editing (Manus 2.0), exact restoration and Code2Video synthesis (GPT-6.3-astra), and balanced cross-tier execution (Gemini 4 Neon). Across the vast majority of evaluated agents, programmatic video creation consistently outpaces real-footage post-production and long-horizon cutting, revealing fine-grained spatiotemporal precision and sustained narrative control as the decisive bottlenecks ahead.",
-          "bodyZh": "真实的视频制作需要智能体完成整个闭环流程：理解原始的多模态素材、规划剪辑方案、调用代码或编辑工具，最终渲染出成品视频。但现有的基准测试要么只考察孤立的视觉子任务，要么局限于短视频的扩散编辑，要么用纯文本代理来替代真实操作。我们推出了FrontierCutBench——一个端到端的基准测试，包含225个真实任务，覆盖9大类别，既有针对长短不一的视听素材的日常后期制作，也有前沿的Code2Video和程序化创作，交付物是可编辑的工程项目，评测协议可分析、可追溯。任务按照真值确定性分为三个层级：确定性任务（L1）由程序对照精确目标自动打分；参考引导任务（L2）结合参考比对与独立缺陷扣分；开放式任务（L3）则通过基于证据的评分标准来评估，这些标准已与人类判断做过校准。在13个受测智能体中，没有一个系统总分达到60/100。Manus 2.0综合排名第一，GPT-6.3-astra和Gemini 4 Neon紧随其后，同处领先梯队——三者的专长各有侧重：Manus 2.0擅长创意叙事剪辑，GPT-6.3-astra在精确修复和Code2Video合成上表现突出，Gemini 4 Neon则在跨层级执行上更为均衡。在绝大多数受测智能体中，程序化视频创作的表现始终优于真实素材的后期制作和长时程剪辑，这说明细粒度的时空精度和持续的叙事把控才是当前最关键的两大瓶颈。",
+          "bodyZh": "真实的视频制作需要一个智能体完成整个闭环：理解原始的多模态素材、规划剪辑、调用代码或编辑工具，并渲染出成片。但现有的基准测试要么只考察孤立的视觉子任务，要么局限于短视频片段的扩散编辑，要么只做纯文本的间接评测。我们推出 FrontierCutBench，这是一个端到端的基准测试，涵盖 9 大类共 225 个真实世界任务，既包括对短到长音视频素材的日常后期制作，也涵盖前沿的 Code2Video 和程序化创作，并提供可编辑的工程交付物和可分析的评测协议。任务按真实标准的明确程度分为三个层级：确定性任务（L1）按精确目标进行程序化评分；参考引导任务（L2）结合参考核对与独立缺陷扣分；开放式任务（L3）则通过与人类判断校准、有证据支撑的评审标准来评估。在受评测的 13 个智能体中，没有一个系统总分达到 60/100。Manus 2.0 综合排名第一，GPT-6.3-astra 和 Gemini 4 Neon 紧随其后，处于领先梯队，并且各自优势明显：Manus 2.0 擅长创意叙事剪辑，GPT-6.3-astra 擅长精确修复和 Code2Video 合成，Gemini 4 Neon 则在跨层级执行上表现均衡。在绝大多数受评测智能体中，程序化视频创作始终领先于真实素材后期制作和长程剪辑，这说明精细的时空精度和持续的叙事控制是未来最关键的两个瓶颈。",
           "freeLink": ""
         },
         {
           "id": "39686718",
           "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
-          "zh": "把Token放在该放的地方：面向3D掩码自编码的惊喜度驱动自适应Token化",
-          "summary": "如果你嫌3D MAE均匀切块太浪费算力，这个用\"惊喜度\"决定在哪下token，把预算花在信息量大的地方",
+          "zh": "把Token用在该用的地方：面向3D掩码自编码的惊讶度驱动自适应Token化",
+          "summary": "如果你在做3D自监督预训练，这篇的思路是别均匀切patch，按\"惊讶度\"动态分配token更省算力",
           "source": "arXiv",
           "url": "http://arxiv.org/abs/2612.29421v1",
           "category": "paper",
@@ -82,14 +82,14 @@
           "time": "12月18日 02:57 · 凌晨",
           "author": "Tommaso Galliena, Austin T. Wang 等",
           "body": "Most 3D point cloud encoders split a point cloud into tokens with fixed geometric priors, such as voxel grids or farthest point sampling, so the number of tokens in a region depends on its size rather than the complexity of its content. In this work, we study how the choice of tokens affects self-supervised learning of 3D scene representations. We propose ATOM (Adaptive TOkens for Masked autoencoders), which learns tokens that adapt to the scene content without labels. A lightweight model learns to predict masked points from their surroundings, and token boundaries are placed where its predictions change, so large uniform surfaces are partitioned into few tokens while detailed regions are split into many. We train a masked autoencoder using independent voxel masking to prevent masked tokens from leaking positional information. We achieve competitive performance on segmentation, visual grounding, and question answering, matching or outperforming other MAE and adaptive tokenization methods while requiring fewer GFLOPs and tokens than existing methods. At its most accurate setting, ATOM uses 5.5x fewer tokens and 5.7x fewer GFLOPs than Volt-B on ScanNet. 3D encoders can thus use far fewer tokens when the tokens follow the scene content.",
-          "bodyZh": "大多数3D点云编码器会把点云拆成一个个标记（token），用的都是固定的几何先验，比如体素网格或者最远点采样。这样一来，一个区域里有多少个标记，取决于这个区域的大小，而不是它内容的复杂程度。在这项工作里，我们研究的是：标记的选择方式，会怎样影响3D场景表示的自监督学习。我们提出了ATOM（自适应标记，Adaptive TOkens for Masked autoencoders），它能根据场景内容自己学习标记，完全不需要标签。具体做法是：用一个轻量级模型去预测被遮住的点，根据周围的点来猜；然后，在模型预测发生变化的地方划分标记边界。这样，大片均匀的表面只分到很少几个标记，而细节丰富的区域会被拆成很多个标记。我们训练一个掩码自编码器（masked autoencoder），用独立的体素掩码（voxel masking）来防止被遮住的标记泄露位置信息。在分割、视觉定位和问答这些任务上，我们取得了有竞争力的表现，跟其他掩码自编码器（MAE）和自适应标记化方法相比，要么持平要么更好，同时需要的GFLOPs和标记数量都更少。在最精确的设置下，ATOM在ScanNet数据集上用的标记数量比Volt-B少5.5倍，GFLOPs少5.7倍。所以说，只要标记能跟着场景内容走，3D编码器就能用少得多的标记。",
+          "bodyZh": "大多数3D点云编码器按照固定的几何规则，比如体素网格或最远点采样，把点云分割成小块，这样一来，一个区域内小块的数量就取决于它的尺寸，而不是内容的复杂程度。在这项工作中，我们研究了小块的选择如何影响3D场景表示的自监督学习。我们提出了ATOM（自适应掩码自动编码器的小块），它能根据场景内容自主学习小块，无需标签。一个轻量级模型学会根据周围环境预测被遮挡的点，而小块的边界就设在预测发生变化的地方，这样大面积的均匀表面就被分成少数几个小块，而细节丰富的区域则被细分为许多小块。我们使用独立的体素掩码训练掩码自动编码器，防止被遮挡的小块泄露位置信息。我们在分割、视觉定位和问答任务上取得了有竞争力的表现，与其他MAE和自适应分词方法相当或更优，同时所需的GFLOPs和小块数量都比现有方法少。在其最精确的设置下，ATOM在ScanNet上使用的小块数量比Volt-B少5.5倍，GFLOPs少5.7倍。因此，当小块跟随场景内容时，3D编码器可以使用少得多的小块。",
           "freeLink": ""
         },
         {
           "id": "bf0ddac4",
           "title": "Executable annotations of SAE features",
           "zh": "SAE特征的可执行标注",
-          "summary": "如果你在做可解释性、拿到SAE特征却只能翻标签看，这篇把特征标注做成可执行的形式，能真正跑起来验证",
+          "summary": "如果你在研究稀疏自编码器的可解释性，却苦于解释结果无法验证，这篇把特征标注做成了能跑起来的代码",
           "source": "arXiv",
           "url": "http://arxiv.org/abs/2612.29416v1",
           "category": "paper",
@@ -97,14 +97,14 @@
           "time": "12月18日 02:56 · 凌晨",
           "author": "Aditya N. Singh",
           "body": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, descriptions collapse to 0.01-0.05 $F_1$ and describe concepts that are 40-200$\\times$ more prevalent than the feature. In this work, we show that annotating a feature is equivalent to learning a Boolean function over the one-hot encoding of a token and its context. We annotate every feature of three GemmaScope dictionaries by learning this function using a monotone linear threshold function (LTF) over (offset, token) literals, and evaluate it directly as a per-token detector on held-out text. These annotations outscore LLM descriptions on the field's own benchmarks, and score $\\sim$5-24$\\times$ higher at natural prevalence. Scored at this scale, the dictionary resolves into strata that balanced evaluation cannot distinguish, and the LTF weights expose multilingual concepts, boilerplate templates, and superposition directly. Applied without modification to a protein language model, the same method recovers established structural motifs such as zinc-finger spacing, Kelch repeats, and P-loop motifs from sequence-only representations. 147k features across the three Gemma dictionaries are annotated and evaluated in 7 hours on one quad-GH200 node, with no LLM in the pipeline. Code and annotations available at: https://github.com/ansingh1214/feature-dissection.",
-          "bodyZh": "稀疏自编码器（SAE）特征在实践中是通过其描述来使用的。虽然特征的激活频率仅为10^-4，但大型语言模型（LLM）的描述却在均衡准确率上被评估。当以自然频率重新评分时，描述的性能骤降至0.01-0.05的F1分数，并且描述的概念比特征本身常见40-200倍。在本研究中，我们展示了对特征进行标注等同于学习一个关于标记及其上下文的独热编码的布尔函数。我们通过使用单调线性阈值函数（LTF）在（偏移量，标记）字面量上学习这一函数，对三个GemmaScope字典中的每个特征进行标注，并直接在保留文本上作为逐标记检测器进行评估。这些标注在本领域的基准测试中得分高于LLM描述，在自然频率下得分高出约5-24倍。在这个尺度上评分，字典解析出均衡评估无法区分的层次，而LTF权重直接揭示了多语言概念、样板模板和叠加现象。未经修改应用于蛋白质语言模型，相同方法能从仅序列表示中恢复出已建立的结构模体，如锌指间距、Kelch重复和P-loop模体。三个Gemma字典中的14.7万个特征在一个四GPU GH200节点上7小时内完成标注和评估，流程中无需LLM。代码和标注可在以下网址获取：https://github.com/ansingh1214/feature-dissection。",
+          "bodyZh": "稀疏自编码器（SAE）特征在实践中是通过它们的描述来使用的。虽然特征出现的频率仅为10^-4，但大语言模型（LLM）的描述却是在平衡准确率上进行评估的。当按自然出现频率重新评分时，这些描述的表现骤降至0.01-0.05的F1分数，并且所描述的概念比特征本身普遍40到200倍。在这项工作中，我们展示了标注一个特征等同于学习一个关于token及其上下文的独热编码的布尔函数。我们通过使用单调线性阈值函数（LTF）在（偏移量，token）字面量上学习这一函数，对三个GemmaScope字典中的每个特征进行标注，并将其直接作为每token检测器在保留文本上进行评估。这些标注在该领域自身的基准测试中得分高于LLM描述，并且在自然出现频率下得分约高出5到24倍。在这种规模下评分，字典分解为平衡评估无法区分的层次，而LTF权重直接揭示了多语言概念、模板化文本和叠加现象。未经修改应用于蛋白质语言模型时，同样的方法能够从仅序列表示中恢复出已建立的结构模体，如锌指间距、Kelch重复和P-loop模体。三个Gemma字典中的14.7万个特征在一台四路GH200节点上7小时内完成标注和评估，整个流程中无需LLM。代码和标注可在以下网址获取：https://github.com/ansingh1214/feature-dissection。",
           "freeLink": ""
         },
         {
           "id": "fd4863d4",
           "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
-          "zh": "DuplexKV：理解并学习全双工语音模型中的KV Cache淘汰策略",
-          "summary": "如果你要做实时全双工语音，KV cache怎么淘汰是个卡点，这篇既拆了机制也学了策略",
+          "zh": "DuplexKV：理解并学习全双工语音模型中的KV Cache淘汰",
+          "summary": "如果你在做全双工语音对话但显存被KV cache吃爆，这篇专门梳理了语音场景下该淘汰哪些历史token",
           "source": "arXiv",
           "url": "http://arxiv.org/abs/2612.29415v1",
           "category": "paper",
@@ -112,14 +112,14 @@
           "time": "12月18日 02:56 · 凌晨",
           "author": "Jungwon Choi, Saehoon Kim 等",
           "body": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze what this cache holds on two full-duplex models, MiniCPM-o 4.5 and Raon-SpeechChat. The cost of losing a token depends not only on its recency and accumulated attention but also on its content and on whether the token belongs to the user or to the agent. Eviction under a budget can also leave the model taking the turn while the reply loses its content, a failure that the next-token loss tracks poorly because the loss scores a given reply token by token rather than the reply that the model generates under eviction. We propose DuplexKV, a lightweight $L_0$-Gate trained jointly with the backbone under a fixed cache budget with an $L_0$-regularized objective and combined with attention and recency at inference, together with Judged Eviction Tuning (JET), which tunes the gate on an LLM judge's verdicts about the replies the model generates. On the user interruption task of Full-Duplex-Bench, DuplexKV with JET attains the highest judge score among prior eviction policies on both backbones even at small budgets, responding to almost every interruption, and its advantage grows as conversations become longer.",
-          "bodyZh": "全双工语音对话模型（full-duplex spoken dialogue models）能一边听一边说，而且双方每个音频帧都会往缓存里追加键值状态（key-value states）。结果就是，内存会随着会话时间越拉越长而增长，哪怕没人说话也在涨，并不是只随双方实际交换了多少语音才增长。我们先拿两个全双工模型 MiniCPM-o 4.5 和 Raon-SpeechChat 来分析一下，这个缓存里到底存了什么。丢掉一个词元（token）的代价，不光看它离现在有多近、攒了多少注意力，还要看它本身的内容，以及它到底属于用户还是属于智能体。在预算限制下做淘汰，还可能让模型抢到话轮、但回复内容却丢了；这种失败用下一个词元损失（next-token loss）很难捕捉到，因为损失是拿一个给定回复逐个词元打分，而不是给模型在淘汰条件下实际生成的整段回复打分。我们提出 DuplexKV：一个轻量级的 L0 门控（L_0-Gate），在固定缓存预算下和主干模型一起联合训练，目标里带 L0 正则化，推理时再结合注意力和新近度；同时配上评判式驱逐调优（Judged Eviction Tuning, JET），用大模型裁判（LLM judge）对模型生成回复的判定来调这个门控。在全双工基准（Full-Duplex-Bench）的用户打断任务上，DuplexKV 加 JET 在两个主干模型上都拿到了比之前各种驱逐策略更高的裁判评分，就算预算很小，也几乎每次打断都能回应，而且对话越长，它的优势越明显。",
+          "bodyZh": "全双工语音对话模型（full-duplex spoken dialogue models）能一边听一边说，而且两位说话者每产生一个音频帧，都会往缓存（cache）里追加键值状态（key-value states）。所以它的内存会随着会话时间越拉越长而增长，哪怕没人说话也一样，并不是只在双方交换了多少语音时才增长。我们先拆解了两个全双工模型 MiniCPM-o 4.5 和 Raon-SpeechChat 的缓存里到底存了什么。丢掉一个词元（token）的代价，不光看它有多新、积累了多少注意力，还要看它的内容，以及它属于用户还是属于智能体。在预算限制下做淘汰（eviction）还可能让模型虽然抢到了发言轮次，但回复内容却丢了；这种失败用下一词元损失（next-token loss）很难捕捉，因为损失是一个词元一个词元地给某条回复打分，而不是给模型在淘汰之后真正生成的那条回复打分。我们提出 DuplexKV：一个轻量级的 L0 门控（L0-Gate），它在固定缓存预算下和主干模型（backbone）一起训练，目标里带 L0 正则化，推理时再结合注意力和新近程度；同时还有评判式淘汰调优（Judged Eviction Tuning, JET），它根据大语言模型评判器（LLM judge）对模型生成回复的判定来调这个门控。在 Full-Duplex-Bench 的用户打断任务上，DuplexKV 配上 JET，即便缓存预算很小，也能在两个主干模型上都拿到此前淘汰策略里最高的评判分数，几乎每次打断都能回应，而且对话越长，它的优势越明显。",
           "freeLink": ""
         },
         {
           "id": "186919a2",
           "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
           "zh": "你的策略看不到什么：基于可观测性估计的机器人数据筛选",
-          "summary": "如果你在堆机器人演示数据，这篇提醒你有些数据策略压根\"看不见\"，得按可观测性来筛",
+          "summary": "如果你在采集机器人数据做训练，这篇提醒你先算清楚哪些信息策略根本看不到，再决定训什么",
           "source": "arXiv",
           "url": "http://arxiv.org/abs/2612.29411v1",
           "category": "paper",
@@ -127,7 +127,7 @@
           "time": "12月18日 02:56 · 凌晨",
           "author": "Tian Gao, Zhengxu Yan 等",
           "body": "Robot imitation learning performance depends critically on the quality of demonstration data. Even successful demonstrations may omit action-relevant information, an aspect of data quality that remains underexplored in robot data curation. We introduce FOCUS, an information-theoretic framework for quantifying observability in offline robot demonstrations, defined as the extent to which policy observations contain the action-relevant information needed to determine an appropriate action. Our key idea is to test whether an auxiliary observation provides information about the demonstration action beyond what is contained in the policy observation. We instantiate this idea using conditional mutual information between the auxiliary observation and actions given policy observations. We use the resulting observability scores to rank demonstrations, filter those with low observability, and train imitation learning policies on the retained data. Empirically, our scores generally rank demonstrations in agreement with human observability judgments across two simulated and four real-robot manipulation tasks. Across six manipulation tasks, FOCUS improves closed-loop policy success by an average of 20.5 percentage points over training on the full dataset while retaining only 60% of the demonstrations.",
-          "bodyZh": "机器人模仿学习（imitation learning）的表现，很大程度上取决于示范数据的质量。就算示范是成功的，也可能漏掉和动作有关的信息，而这一点在机器人数据整理里还没被充分研究。我们提出一个叫FOCUS的信息论框架（information-theoretic framework），用来量化离线机器人示范里的可观测性（observability），也就是策略观测（policy observations）到底在多大程度上包含了判断合适动作所需要的动作相关信息。我们的核心思路是：看看辅助观测（auxiliary observation）能不能提供示范动作的信息，而且这些信息是策略观测里原本没有的。具体来说，我们用给定策略观测时，辅助观测和动作之间的条件互信息（conditional mutual information）来实现这个想法。然后用算出来的可观测性分数给示范排序，把可观测性低的过滤掉，再用保留下来的数据训练模仿学习策略。实验上，在两项模拟任务和四项真实机器人操作任务中，我们的分数给示范排出来的顺序，总体上和人类对可观测性的判断一致。在六项操作任务里，FOCUS只保留60%的示范，却比用完整数据集训练时，闭环策略成功率平均提高了20.5个百分点。",
+          "bodyZh": "机器人模仿学习的效果，关键就看演示数据的质量。但即便是成功的演示，也可能漏掉一些跟动作相关的信息——这是数据质量中一个还没被充分关注的方面。我们推出一个叫FOCUS的信息论框架，用来量化离线机器人演示中的可观测性（observability），也就是策略观测（policy observations）里到底包含了多少能决定合适动作的信息。核心思路是：测试一个辅助观测（auxiliary observation）能否提供演示动作的信息，且这些信息是策略观测里没有的。具体实现上，我们用条件互信息（conditional mutual information）来衡量，在给定策略观测的条件下，辅助观测和动作之间还有多少信息关联。然后用算出来的可观测性分数给演示数据排序，过滤掉可观测性低的那些，再用保留下来的数据训练模仿学习策略。实验上，我们的分数在排序演示数据时，跟人类的可观测性判断基本一致，覆盖了两个仿真任务和四个真实机器人操作任务。在六个操作任务中，FOCUS只保留60%的演示数据，却能让闭环策略成功率平均提升20.5个百分点，相比用全量数据训练效果更好。",
           "freeLink": ""
         }
       ]
